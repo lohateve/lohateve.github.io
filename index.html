@@ -8,24 +8,24 @@
     <meta property="og:type" content="website">
   <meta property="og:title" content="天母的優格">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="description" content="天母的優格　中信房屋天母忠誠加盟店">
-  <meta property="og:description" content="天母的優格　中信房屋天母忠誠加盟店">
+  <meta name="description" content="天母的優格　買賣租賃，我來搞定　STORY">
+  <meta property="og:description" content="天母的優格　買賣租賃，我來搞定　STORY">
   <meta property="og:image" content="https://lohateve.github.io/assets/images/listings/changhong-tianmu/og.jpg">
   <meta name="twitter:image" content="https://lohateve.github.io/assets/images/listings/changhong-tianmu/og.jpg">
   <link rel="canonical" href="https://lohateve.github.io/">
   <meta property="og:url" content="https://lohateve.github.io/">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=c901342f">
+  <link rel="stylesheet" href="assets/css/style.css?v=d735ea66">
   
   <script src="assets/js/site.js" defer></script>
-  <script src="assets/js/filters.js" defer></script>
+  <script src="assets/js/carousel.js" defer></script>
 </head>
-<body class="home">
+<body class="home land-home">
 <a class="skip-link" href="#top">跳到主要內容</a>
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="nav__logo" href="index.html">天母的優格</a>
-    <a class="btn btn--solid nav__bar-cta" href="https://line.me/ti/p/G1rRvflCQE" rel="noopener noreferrer" target="_blank">用 LINE 約看</a>
+    <a class="btn btn--line nav__bar-cta" href="https://line.me/ti/p/G1rRvflCQE" rel="noopener noreferrer" target="_blank">LINE</a>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="開啟選單"><span></span></button>
     <div class="nav__panel" id="nav-panel">
       <div class="nav__panel-bar">
@@ -33,217 +33,54 @@
         <button class="nav__close" type="button" aria-label="關閉選單">×</button>
       </div>
       <ul class="nav__links">
-        <li><a href="#listings">物件</a></li><li><a href="articles/">文章</a></li>
+        <li><a href="index.html" class="is-current" aria-current="page"><span class="nw">HOME</span></a></li><li><a href="about/"><span class="nw">ABOUT</span></a></li><li><a href="for-sale/"><span class="nw">FOR SALE</span></a></li><li><a href="articles/"><span class="nw">BLOG</span></a></li><li><a href="contact/"><span class="nw">CONTACT</span></a></li>
       </ul>
-      <div class="nav__cta"><a class="btn btn--solid" href="https://line.me/ti/p/G1rRvflCQE" rel="noopener noreferrer" target="_blank">用 LINE 約看</a></div>
+      
+      <div class="nav__cta"><a class="btn btn--line" href="https://line.me/ti/p/G1rRvflCQE" rel="noopener noreferrer" target="_blank">LINE</a></div>
     </div>
   </div>
 </header>
 <main id="top">
-  <section class="home-hero">
+  <section class="home-hero land-hero">
     <div class="home-hero-media" aria-hidden="true"><img src="assets/images/listings/zhishan-villa/photo-03.jpg" alt="" width="1920" height="1280" fetchpriority="high"></div>
     <div class="home-hero-band">
       <div class="wrap">
         <div>
-          <p class="kicker">@TMD_yogurt</p>
-<h1><span class="nw">天母的優格</span></h1>
+          <h1 class="land-title"><span class="nw">天母的優格</span></h1>
+          <p class="land-sub"><span class="nw">買賣租賃，我來搞定</span></p>
+          <p class="land-name">STORY</p>
         </div>
-        <div class="btn-row form-actions form-actions-hero"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfgd1Gr5Ier1Zw3FLSIcCSLkbBQtFWSE0MMMrSNYqtbVR_wrg/viewform" rel="noopener noreferrer" target="_blank">我要賣屋</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfwgAmoFwXzCyb_sa5NgNKXgEsrNvfC2p3hT3B3Zudo0klbyQ/viewform" rel="noopener noreferrer" target="_blank">我要買屋</a></div>
+        <div class="btn-row land-entry">
+          <a class="btn btn--solid" href="for-sale/"><span class="nw">看待售物件</span></a>
+          <a class="btn" href="articles/"><span class="nw">讀文章</span></a>
+          <a class="btn" href="contact/"><span class="nw">聯絡</span></a>
+        </div>
       </div>
     </div>
   </section>
-  <section class="filter-bar" aria-label="篩選物件">
+  <section class="home-pick" id="for-sale-pick">
     <div class="wrap">
-      <button class="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-panel">
-        <span>篩選</span><span class="filter-count" data-filter-count></span>
-      </button>
-      <form class="filter-panel" id="filter-panel" autocomplete="off">
-        <label class="filter-field"><span>區域</span>
-          <select name="area"><option value="">全部</option><option value="士林">士林</option><option value="北投">北投</option><option value="信義">信義</option><option value="松山">松山</option><option value="內湖">內湖</option><option value="中山">中山</option></select>
-        </label>
-        <label class="filter-field"><span>總價</span>
-          <select name="price">
-            <option value="">不限</option>
-            <option value="0-3000">3000萬以下</option>
-            <option value="3000-5000">3000到5000萬</option>
-            <option value="5000-8000">5000到8000萬</option>
-            <option value="8000-">8000萬以上</option>
-          </select>
-        </label>
-        <label class="filter-field"><span>房數</span>
-          <select name="rooms">
-            <option value="">不限</option>
-            <option value="1">1房</option>
-            <option value="2">2房</option>
-            <option value="3">3房</option>
-            <option value="4">4房以上</option>
-          </select>
-        </label>
-        <label class="filter-field"><span>車位</span>
-          <select name="parking">
-            <option value="">不限</option>
-            <option value="1">有車位</option>
-            <option value="0">沒有車位</option>
-          </select>
-        </label>
-        <label class="filter-field"><span>建物類型</span>
-          <select name="buildingClass"><option value="">不限</option><option value="公寓">公寓</option><option value="華廈">華廈</option><option value="社區大樓">社區大樓</option></select>
-        </label>
-        <div class="filter-foot">
-          <p class="filter-result" data-filter-result></p>
-          <label class="check-sold"><input type="checkbox" id="show-sold" name="sold">顯示已售</label>
-          <button class="filter-reset" type="reset">清除條件</button>
+      <div class="section-head"><h2>FOR SALE</h2>
+        <div class="carousel-tools">
+          <button type="button" class="carousel-btn" data-dir="-1" aria-label="上一則">‹</button>
+          <button type="button" class="carousel-btn" data-dir="1" aria-label="下一則">›</button>
+          <a href="for-sale/"><span class="nw">全部</span></a>
         </div>
-      </form>
+      </div>
+      <div class="carousel" data-carousel>
+        <div class="carousel-viewport" tabindex="0" aria-roledescription="carousel" aria-label="待售物件">
+          <div class="carousel-track"><a class="listing-card" data-listing href="listings/changhong-tianmu/" data-area="士林" data-price="5100" data-rooms="3" data-parking="1" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/changhong-tianmu/photo-01.jpg" alt="客廳沙發區，窗邊採光" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">士林區</span><span class="nw">忠義街</span></p><h2>長虹天母高樓美裝雙車位</h2><p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">5100<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/changyin/" data-area="北投" data-price="3790" data-rooms="2" data-parking="1" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/changyin/photo-01.jpg" alt="客廳餐廳與開放式廚房" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">北投區</span><span class="nw">北科路</span></p><h2>北士科常殷一域前棟兩房雙衛</h2><p class="sum"><span class="nw">2房2廳1.5衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">3790<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/daziran/" data-area="北投" data-price="2350" data-rooms="2" data-parking="1" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/daziran/photo-01.jpg" alt="客廳望向陽台與山景" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">北投區</span><span class="nw">行義路</span></p><h2>獨家天母大自然景觀宅坡平車</h2><p class="sum"><span class="nw">2房2廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">2350<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/guomei-xinyi/" data-area="信義" data-price="40800" data-rooms="5" data-parking="1" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/guomei-xinyi/photo-01.jpg" alt="毛胚客廳區，窗外有城市景觀" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">信義區</span><span class="nw">忠孝東路五段</span></p><h2>國美信義花園頂樓戶</h2><p class="sum"><span class="nw">5房3廳4衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">40800<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/jianan/" data-area="松山" data-price="6580" data-rooms="3" data-parking="1" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/jianan/photo-01.jpg" alt="客廳看出去，陽明山就在窗外" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">松山區</span><span class="nw">三民路43巷</span></p><h2>松山三民高樓山景典藏宅</h2><p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">6580<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/jinhu/" data-area="內湖" data-price="1750" data-rooms="3" data-parking="0" data-building-class="公寓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/jinhu/photo-01.jpg" alt="客廳與磁磚地板" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">內湖區</span><span class="nw">金湖路</span></p><h2>內湖站AIT旁三房公寓</h2><p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">無車位</span> · <span class="nw">公寓</span></p><p class="card-price">1750<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/meiti/" data-area="中山" data-price="3980" data-rooms="3" data-parking="1" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/meiti/photo-01.jpg" alt="雨棚庭院木桌與座椅" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">中山區</span><span class="nw">敬業三路162巷</span></p><h2>美堤大庭院三房一樓坡平車</h2><p class="sum"><span class="nw">3房2廳3衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">3980<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/tianmu-guoxiao/" data-area="士林" data-price="2488" data-rooms="3" data-parking="0" data-building-class="公寓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/tianmu-guoxiao/photo-01.jpg" alt="客廳沙發區與電視牆" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">士林區</span><span class="nw">天母北路</span></p><h2>天母國小美妝3房</h2><p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">無車位</span> · <span class="nw">公寓</span></p><p class="card-price">2488<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/xinmoshi/" data-area="北投" data-price="1958" data-rooms="2" data-parking="1" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/xinmoshi/photo-01.jpg" alt="窗邊看出去，整片山跟樹" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">北投區</span><span class="nw">復興四路</span></p><h2>新摩市景觀兩房車位</h2><p class="sum"><span class="nw">2房(室)1廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">1958<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/yuntian/" data-area="北投" data-price="2588" data-rooms="2" data-parking="1" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/yuntian/photo-01.jpg" alt="客廳" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">北投區</span><span class="nw">溫泉路</span></p><h2>雲天高樓溫泉美宅</h2><p class="sum"><span class="nw">2房1廳1衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">2588<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/zhishan-villa/" data-area="士林" data-price="2780" data-rooms="1" data-parking="1" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/zhishan-villa/photo-03.jpg" alt="客廳望向陽台與山景" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">士林區</span><span class="nw">至善路二段</span></p><h2>川普至善Villa</h2><p class="sum"><span class="nw">1房1廳1衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">2780<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/zhongcheng/" data-area="士林" data-price="4980" data-rooms="4" data-parking="0" data-building-class="社區大樓" data-status="sale"><div class="card-photo"><img src="assets/images/listings/zhongcheng/photo-01.jpg" alt="客廳望向陽台，窗外一片綠" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">士林區</span><span class="nw">忠誠路一段16巷</span></p><h2>天母第一社區美裝四房</h2><p class="sum"><span class="nw">4房2廳2衛</span> · <span class="nw">無車位</span> · <span class="nw">社區大樓</span></p><p class="card-price">4980<small>萬</small></p></div></a><a class="listing-card" data-listing href="listings/zhongjing/" data-area="士林" data-price="4880" data-rooms="3" data-parking="1" data-building-class="華廈" data-status="sale"><div class="card-photo"><img src="assets/images/listings/zhongjing/photo-01.jpg" alt="客廳望向餐廳與廚房" width="1600" height="1200"></div><div class="card-meta"><p class="loc"><span class="nw">士林區</span><span class="nw">忠誠路一段173巷</span></p><h2>忠誠靜巷電梯三房+車位</h2><p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">華廈</span></p><p class="card-price">4880<small>萬</small></p></div></a></div>
+        </div>
+      </div>
     </div>
   </section>
-  <section class="listings" id="listings" aria-live="polite">
-      <a class="listing-card" data-listing href="listings/changhong-tianmu/index.html"
-         data-area="士林" data-price="5100" data-rooms="3"
-         data-parking="1" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/changhong-tianmu/photo-01.jpg" alt="客廳沙發區，窗邊採光" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">士林區</span><span class="nw">忠義街</span></p>
-          <h2>長虹天母高樓美裝雙車位</h2>
-          <p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">5100<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/changyin/index.html"
-         data-area="北投" data-price="3790" data-rooms="2"
-         data-parking="1" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/changyin/photo-01.jpg" alt="客廳餐廳與開放式廚房" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">北投區</span><span class="nw">北科路</span></p>
-          <h2>北士科常殷一域前棟兩房雙衛</h2>
-          <p class="sum"><span class="nw">2房2廳1.5衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">3790<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/daziran/index.html"
-         data-area="北投" data-price="2350" data-rooms="2"
-         data-parking="1" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/daziran/photo-01.jpg" alt="客廳望向陽台與山景" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">北投區</span><span class="nw">行義路</span></p>
-          <h2>獨家天母大自然景觀宅坡平車</h2>
-          <p class="sum"><span class="nw">2房2廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">2350<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/guomei-xinyi/index.html"
-         data-area="信義" data-price="40800" data-rooms="5"
-         data-parking="1" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/guomei-xinyi/photo-01.jpg" alt="毛胚客廳區，窗外有城市景觀" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">信義區</span><span class="nw">忠孝東路五段</span></p>
-          <h2>國美信義花園頂樓戶</h2>
-          <p class="sum"><span class="nw">5房3廳4衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">40800<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/jianan/index.html"
-         data-area="松山" data-price="6580" data-rooms="3"
-         data-parking="1" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/jianan/photo-01.jpg" alt="客廳看出去，陽明山就在窗外" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">松山區</span><span class="nw">三民路43巷</span></p>
-          <h2>松山三民高樓山景典藏宅</h2>
-          <p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">6580<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/jinhu/index.html"
-         data-area="內湖" data-price="1750" data-rooms="3"
-         data-parking="0" data-building-class="公寓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/jinhu/photo-01.jpg" alt="客廳與磁磚地板" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">內湖區</span><span class="nw">金湖路</span></p>
-          <h2>內湖站AIT旁三房公寓</h2>
-          <p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">無車位</span> · <span class="nw">公寓</span></p>
-          <p class="card-price">1750<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/meiti/index.html"
-         data-area="中山" data-price="3980" data-rooms="3"
-         data-parking="1" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/meiti/photo-01.jpg" alt="雨棚庭院木桌與座椅" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">中山區</span><span class="nw">敬業三路162巷</span></p>
-          <h2>美堤大庭院三房一樓坡平車</h2>
-          <p class="sum"><span class="nw">3房2廳3衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">3980<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/tianmu-guoxiao/index.html"
-         data-area="士林" data-price="2488" data-rooms="3"
-         data-parking="0" data-building-class="公寓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/tianmu-guoxiao/photo-01.jpg" alt="客廳沙發區與電視牆" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">士林區</span><span class="nw">天母北路</span></p>
-          <h2>天母國小美妝3房</h2>
-          <p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">無車位</span> · <span class="nw">公寓</span></p>
-          <p class="card-price">2488<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/xinmoshi/index.html"
-         data-area="北投" data-price="1958" data-rooms="2"
-         data-parking="1" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/xinmoshi/photo-01.jpg" alt="窗邊看出去，整片山跟樹" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">北投區</span><span class="nw">復興四路</span></p>
-          <h2>新摩市景觀兩房車位</h2>
-          <p class="sum"><span class="nw">2房(室)1廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">1958<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/yuntian/index.html"
-         data-area="北投" data-price="2588" data-rooms="2"
-         data-parking="1" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/yuntian/photo-01.jpg" alt="客廳" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">北投區</span><span class="nw">溫泉路</span></p>
-          <h2>雲天高樓溫泉美宅</h2>
-          <p class="sum"><span class="nw">2房1廳1衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">2588<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/zhishan-villa/index.html"
-         data-area="士林" data-price="2780" data-rooms="1"
-         data-parking="1" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/zhishan-villa/photo-03.jpg" alt="客廳望向陽台與山景" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">士林區</span><span class="nw">至善路二段</span></p>
-          <h2>川普至善Villa</h2>
-          <p class="sum"><span class="nw">1房1廳1衛</span> · <span class="nw">有車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">2780<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/zhongcheng/index.html"
-         data-area="士林" data-price="4980" data-rooms="4"
-         data-parking="0" data-building-class="社區大樓" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/zhongcheng/photo-01.jpg" alt="客廳望向陽台，窗外一片綠" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">士林區</span><span class="nw">忠誠路一段16巷</span></p>
-          <h2>天母第一社區美裝四房</h2>
-          <p class="sum"><span class="nw">4房2廳2衛</span> · <span class="nw">無車位</span> · <span class="nw">社區大樓</span></p>
-          <p class="card-price">4980<small>萬</small></p>
-        </div>
-      </a>
-      <a class="listing-card" data-listing href="listings/zhongjing/index.html"
-         data-area="士林" data-price="4880" data-rooms="3"
-         data-parking="1" data-building-class="華廈" data-status="sale">
-        <div class="card-photo"><img src="assets/images/listings/zhongjing/photo-01.jpg" alt="客廳望向餐廳與廚房" width="1600" height="1200"></div>
-        <div class="card-meta">
-          <p class="loc"><span class="nw">士林區</span><span class="nw">忠誠路一段173巷</span></p>
-          <h2>忠誠靜巷電梯三房+車位</h2>
-          <p class="sum"><span class="nw">3房2廳2衛</span> · <span class="nw">有車位</span> · <span class="nw">華廈</span></p>
-          <p class="card-price">4880<small>萬</small></p>
-        </div>
-      </a>
-    <p class="empty-listings filter-empty" hidden>沒有符合條件的物件　換個條件看看</p>
+  <section class="home-articles" id="blog">
+    <div class="wrap">
+      <div class="section-head"><h2>BLOG</h2><a href="articles/"><span class="nw">全部</span></a></div>
+      <div class="art-list"><a class="art-card" href="articles/estate-gift-tax-2027/"><div class="art-card-img"><img src="assets/images/articles/estate-gift-tax-2027/cover.webp" alt="天母山邊綠樹成蔭的住宅街道，兩側是有陽台植栽的低樓層公寓" width="1280" height="720" loading="lazy"></div><div class="art-card-meta"><p class="art-card-date">2026-12-03<span><span class="nw">約 5 分鐘閱讀</span></span></p><h2><span class="nw">116 年</span><span class="nw">遺產稅免稅額調到</span> <span class="nw">1,492 萬</span> <span class="nw">贈與稅調到</span> <span class="nw">273 萬</span> <span class="nw">今年跟明年用的數字不一樣</span></h2></div></a></div>
+    </div>
   </section>
-  <section class="home-articles" id="articles"><div class="wrap"><div class="section-head"><h2>文章</h2></div><div class="art-list"><a class="art-card" href="articles/estate-gift-tax-2027/"><div class="art-card-img"><img src="assets/images/articles/estate-gift-tax-2027/cover.webp" alt="天母山邊綠樹成蔭的住宅街道，兩側是有陽台植栽的低樓層公寓" width="1280" height="720" loading="lazy"></div><div class="art-card-meta"><p class="art-card-date">2026-12-03<span><span class="nw">約 5 分鐘閱讀</span></span></p><h2><span class="nw">116 年</span><span class="nw">遺產稅免稅額調到</span> <span class="nw">1,492 萬</span> <span class="nw">贈與稅調到</span> <span class="nw">273 萬</span> <span class="nw">今年跟明年用的數字不一樣</span></h2></div></a></div></div></section>
+  <section class="home-connect"><div class="wrap"><div class="btn-row form-actions form-actions-home"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfgd1Gr5Ier1Zw3FLSIcCSLkbBQtFWSE0MMMrSNYqtbVR_wrg/viewform" rel="noopener noreferrer" target="_blank">我要賣屋</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfwgAmoFwXzCyb_sa5NgNKXgEsrNvfC2p3hT3B3Zudo0klbyQ/viewform" rel="noopener noreferrer" target="_blank">我要買屋</a></div><div class="btn-row"><a class="btn btn--line" href="https://line.me/ti/p/G1rRvflCQE" rel="noopener noreferrer" target="_blank">LINE</a><a class="btn" href="tel:+886916601973">打電話</a><a class="btn" href="https://ig.me/m/TMD_yogurt" rel="noopener noreferrer" target="_blank">IG 私訊</a></div></div></section>
 </main>
 
 <footer class="footer" id="contact">
@@ -256,7 +93,7 @@
       </div>
       <div>
         <h3>網站</h3>
-        <ul><li><a href="#listings">物件</a></li><li><a href="articles/">文章</a></li></ul>
+        <ul><li><a href="index.html">首頁</a></li><li><a href="about/">關於</a></li><li><a href="for-sale/">待售物件</a></li><li><a href="articles/">文章</a></li><li><a href="contact/">聯絡</a></li></ul>
       </div>
       <div>
         <h3>約看</h3>
