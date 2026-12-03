@@ -1017,3 +1017,27 @@ body.lb-on { overflow: hidden; }
   .art-meta { flex-direction: column; }
   .art-meta > *:not(:last-child)::after { display: none; }
 }
+
+.ex-wrap { margin: 2.5rem 0 3.25rem; }
+.ex-flag {
+  margin: 0 0 1rem !important;
+  display: inline-block;
+  padding: 0 0.7rem;
+  border: 1px solid var(--line);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  line-height: 1.9;
+  color: var(--muted);
+}
+.ex-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.ex-card { background: var(--bg); padding: 1.75rem 1.5rem 1.5rem; }
+.ex-kicker { margin: 0 0 0.35rem !important; font-size: 12px; letter-spacing: 0.22em; color: var(--sage-ink); }
+.ex-card h3 { margin: 0 0 0.9rem; font-size: 20px; font-weight: 500; letter-spacing: 0.12em; }
+.ex-assume { margin: 0 0 1.1rem !important; font-size: 15px; color: var(--muted); letter-spacing: 0.04em; }
+.ex-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.25rem; padding: 1rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.ex-year { margin: 0 0 0.35rem !important; font-size: 12px; letter-spacing: 0.12em; color: var(--muted); }
+.ex-num { margin: 0 !important; font-size: clamp(16px, 1.6vw, 20px); font-weight: 500; letter-spacing: 0.02em; line-height: 1.45; }
+.ex-delta { margin: 1rem 0 0 !important; font-size: 15px; letter-spacing: 0.04em; color: var(--sage-ink); }
+@media (max-width: 719px) {
+  .ex-cards { grid-template-columns: minmax(0, 1fr); }
+}
