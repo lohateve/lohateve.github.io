@@ -1044,3 +1044,42 @@ body.lb-on { overflow: hidden; }
 
 .ex-quota .ex-cards { grid-template-columns: minmax(0, 1fr); }
 .ex-quota .ex-num { font-size: clamp(22px, 2.4vw, 32px); font-weight: 500; }
+
+.art-sec h3 {
+  margin: 0 0 1.1rem;
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+}
+.art-ol { margin: 0 0 0.8em; padding: 0 0 0 1.4em; }
+.art-ol li { margin: 0 0 0.55em; padding: 0; }
+.art-ol a { text-underline-offset: 0.3em; text-decoration-thickness: 1px; }
+.table-scroll { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.25rem 0 1.75rem; }
+.art-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.7;
+  letter-spacing: 0.03em;
+}
+.art-table th, .art-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.7em 0.85em 0.7em 0;
+  text-align: left;
+  vertical-align: top;
+  background: transparent;
+}
+.art-table th {
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.art-table td .nw { white-space: nowrap; }
+@media (max-width: 719px) {
+  .art-table { font-size: 13px; }
+  .art-table th, .art-table td { padding: 0.55em 0.7em 0.55em 0; }
+}
+
+.chart-head { min-width: 0; }
+.chart-head h3 { min-width: 0; max-width: 100%; text-wrap: pretty; }
