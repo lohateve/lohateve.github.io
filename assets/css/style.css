@@ -926,6 +926,8 @@ body.lb-on { overflow: hidden; }
 .art-hero { padding: 2.25rem 0 0; }
 .art-cover { margin: 0; }
 .art-cover img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; }
+.art-lead-fig { margin: 0 0 3rem; }
+.art-lead-fig img { width: 100%; height: auto; display: block; }
 .art-head { padding: 3.25rem 0 3rem; max-width: 54rem; }
 .art-head .kicker a { text-decoration: none; }
 .art-head h1 {
@@ -1132,6 +1134,7 @@ body.lb-on { overflow: hidden; }
 @media (max-width: 719px) {
   .art-cover img { aspect-ratio: 4 / 3; }
   .art-head { padding: 2.25rem 0 2rem; }
+  .art-lead-fig { margin-bottom: 2rem; }
   .art-body { font-size: 16.5px; }
   .keybox { padding: 1.4rem 1.25rem 0.75rem 20px; }
   .stats { grid-template-columns: minmax(0, 1fr); }
