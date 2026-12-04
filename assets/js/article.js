@@ -2,7 +2,7 @@
   var toc = document.querySelector(".toc");
   if (!toc) return;
   var btn = toc.querySelector(".toc-toggle");
-  var mq = window.matchMedia("(max-width: 999px)");
+  var mq = window.matchMedia("(max-width: 1279px)");
   function sync() {
     var small = mq.matches;
     toc.classList.toggle("is-collapsed", small);
