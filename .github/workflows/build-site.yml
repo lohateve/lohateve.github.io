@@ -1,7 +1,7 @@
 name: 重建網站
 
 # Pages CMS 存檔（或任何人改了內容檔 / 建站程式）後，自動重建 HTML 並推回 main，
-# GitHub Pages（main 分支根目錄）再把新版發佈出去。
+# GitHub Pages（main 分支根目錄）偵測到這次推送後會自動發佈新版。
 on:
   push:
     branches: [main]
@@ -18,7 +18,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: build-site
@@ -69,12 +68,3 @@ jobs:
             echo "Could not push generated pages after 5 attempts." >&2
             exit 1
           fi
-          echo "PUSHED=$pushed" >> "$GITHUB_ENV"
-
-      - name: Ask GitHub Pages to publish
-        if: env.PUSHED == 'yes'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent \
-            || echo "Pages build request failed; the push itself normally starts a Pages build."
