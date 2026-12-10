@@ -450,14 +450,14 @@
         modeTabs.forEach(function (other) {
           other.setAttribute('aria-selected', String(other === tab));
         });
-        if (modeField) modeField.value = mode === 'buy' ? '預約買屋或賞屋需求' : '保密賣屋與資產評估';
+        if (modeField) modeField.value = mode === 'buy' ? '預約買屋或賞屋需求' : '委託售屋與行情評估';
         if (locationLabel) {
           locationLabel.textContent = mode === 'buy'
             ? '偏好的天母或台北路段與社區（必填）'
-            : '物件路段或社區名稱（必填）';
+            : '物件門牌地址（必填）';
         }
         if (goalSelect) {
-          goalSelect.value = mode === 'buy' ? '預約一對一看屋與買方需求配對' : '高隱私不公開委託評估';
+          goalSelect.value = mode === 'buy' ? '預約一對一看屋與買方需求配對' : '委託售屋與行情評估';
         }
         if (externalFormLink) {
           externalFormLink.setAttribute('href', mode === 'buy' ? BUYER_GOOGLE_FORM : SELLER_GOOGLE_FORM);
@@ -535,7 +535,7 @@
         setFieldError(
           ownerContact,
           errContact,
-          '請輸入有效手機號碼或電子郵件地址，以便回覆保密簡報或看屋安排。'
+          '請輸入有效手機號碼或電子郵件地址，以便回覆實價分析或看屋安排。'
         );
         hasError = true;
       } else {
@@ -546,7 +546,7 @@
         setFieldError(
           propertyLocation,
           errLocation,
-          '請填寫約略路段或社區名稱即可，無須填入詳細門牌號。'
+          '請填寫物件門牌地址（或偏好的社區與路段），方便為您調閱謄本或安排看屋。'
         );
         hasError = true;
       } else {
@@ -563,14 +563,14 @@
 
       if (formStatusError) formStatusError.hidden = true;
 
-      var modeTitle = modeField && modeField.value ? modeField.value : '天母資產保密評估預約';
+      var modeTitle = modeField && modeField.value ? modeField.value : '天母行情評估預約';
       var summaryLines = [
         '【' + modeTitle + '】',
         '貴賓稱謂：' + ownerName.value.trim(),
         '聯繫方式：' + ownerContact.value.trim(),
-        '路段或社區：' + propertyLocation.value.trim(),
+        '地址或社區：' + propertyLocation.value.trim(),
         '坪數級距：' + (propertySize ? propertySize.value : '尚未確認'),
-        '諮詢需求：' + (consultGoal ? consultGoal.value : '資產行情保密試算'),
+        '諮詢需求：' + (consultGoal ? consultGoal.value : '實價行情評估'),
         '補充說明：' + (propertyNotes && propertyNotes.value.trim() ? propertyNotes.value.trim() : '無')
       ].join('\n');
 
@@ -629,11 +629,11 @@
 
   var legalContent = {
     privacy: {
-      title: '隱私權保護與保密政策',
+      title: '隱私權保護政策',
       paragraphs: [
-        '圓璽不動產股份有限公司（中信房屋天母忠誠加盟店，以下簡稱本團隊）極為重視天母與雙北屋主之個人資料與資產隱私安全。',
-        '您在預約免費保密評估所提供的稱謂、聯繫方式、路段或社區資訊，僅用於簡琛祐顧問為您製作專屬實價行情簡報、格局評估與約訪聯繫之用。未經您書面或明確同意，本團隊絕不會將您的門牌地址、屋主身分或聯絡資訊公開刊登、轉交第三方仲介或用於非經授權之行銷用途。',
-        '若您需查詢、更正或請求刪除過往留存之評估聯絡資料，請來信至 story.cy.chien@sealproperty.com.tw 或致電 (02) 2875 6777 辦理。'
+        '圓璽不動產股份有限公司（中信房屋天母忠誠加盟店，以下簡稱本團隊）重視屋主與買方之個人資料安全。',
+        '您提供的門牌地址僅供調閱謄本、查詢實價與一對一聯繫使用，未經您同意絕不公開刊登或轉交第三方。',
+        '若您需查詢、更正或請求刪除過往留存之聯絡資料，請來信至 story.cy.chien@sealproperty.com.tw 或致電 (02) 2875 6777 辦理。'
       ]
     },
     terms: {

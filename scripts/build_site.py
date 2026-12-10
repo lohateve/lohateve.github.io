@@ -156,7 +156,7 @@ def render_nav(active: str, prefix: str) -> str:
       </li>
     </ul>
     <div class="mobile-menu-footer">
-      <a class="btn btn-primary button-md" href="{cta_href}">預約免費保密資產評估</a>
+      <a class="btn btn-primary button-md" href="{cta_href}">預約免費行情評估</a>
       <p class="caption-2 muted-text">簡琛祐 · 中信房屋天母忠誠加盟店 · 0916 601 973</p>
     </div>
   </div>"""
@@ -297,7 +297,7 @@ def build_404() -> str:
         </p>
         <h1 class="heading-2">這個頁面可能已下架或調整網址</h1>
         <p class="body-3 muted-text">
-          您造訪的物件或許已完成成交或移至新路徑。您可以返回首頁預約保密資產評估，或直接瀏覽目前在售之天母與台北精選住宅。
+          您造訪的物件或許已完成成交或移至新路徑。您可以返回首頁預約免費行情評估，或直接瀏覽目前在售之天母與台北精選住宅。
         </p>
         <div class="result-actions">
           <a class="btn btn-primary button-md" href="/">返回天母的優格首頁</a>
@@ -330,7 +330,7 @@ def build_about() -> str:
         ("空間現場攝影", "親自掌鏡把房子現場真實的尺度與光線拍出來，讓準買方在螢幕前就能先走進空間感受氛圍。"),
         ("節奏剪輯影片", "把看屋影片剪成看得完的長度，格局關係和動線優點一支短片講清楚，有效過濾無效帶看。"),
         ("誠實白話文案", "不用空泛華麗的話術堆砌，用白話直接講清楚房屋的好處與需要注意的地方，加速雙方互信。"),
-        ("獨立網頁架設", "您現在瀏覽的整個網站架構，就是我自己寫碼設計與架設維護，讓每一件委託獲得專屬的策展級展示。"),
+        ("獨立網頁架設", "您現在瀏覽的整個網站架構，就是我自己寫碼設計與架設維護，讓每一間委託物件獲得專屬的獨立物件網頁。"),
     ]
     skill_cards = "\n".join(
         f"""          <article class="benefit-card" data-reveal>
@@ -407,7 +407,7 @@ def build_about() -> str:
 
             <div class="result-actions">
               <a class="btn btn-primary button-md" href="{prefix}contact/#consult-form">
-                <span>預約一對一保密諮詢</span>
+                <span>預約一對一諮詢</span>
                 {ARROW_RIGHT_SVG}
               </a>
               <a class="btn btn-secondary button-md" href="https://www.instagram.com/TMD_yogurt/" target="_blank" rel="noopener noreferrer">追蹤 Instagram</a>
@@ -431,7 +431,7 @@ def build_about() -> str:
               核心服務區域為天母與北投，無論是想賣房、想買房或想租房，都能直接找我討論；所屬圓璽不動產同步串聯天母忠誠、天母蘭雅、仁愛敦南、信義 101 與林口 A9 據點，以及商仲、土開與資產管理部門。
             </p>
             <div class="result-actions">
-              <a class="btn btn-secondary button-sm" href="{prefix}for-sale/">瀏覽在售 15 件作品</a>
+              <a class="btn btn-secondary button-sm" href="{prefix}for-sale/">瀏覽全部 15 件待售案件</a>
               <a class="btn btn-ghost button-sm" href="{prefix}contact/">查看門市與聯繫資訊</a>
             </div>
           </figcaption>
@@ -529,7 +529,7 @@ def build_for_sale(listings: list[dict]) -> str:
     prefix = "../"
     head = render_head(
         title="待售物件｜天母的優格 簡琛祐",
-        description="瀏覽天母、士林、北投與台北市精華區共 15 件在售住宅作品，提供區域、總價、房數、車位與建物類型即時篩選。",
+        description="瀏覽天母、士林、北投與台北市精華區共 15 件待售案件，提供區域、總價、房數、車位與建物類型即時篩選。",
         canonical="https://lohateve.github.io/for-sale/",
         og_image="https://lohateve.github.io/assets/images/listings/changhong-tianmu/og.jpg",
         prefix=prefix,
@@ -559,7 +559,7 @@ def build_for_sale(listings: list[dict]) -> str:
           <span class="hero-line">嚴選天母與雙北在售住宅</span>
         </h1>
         <p class="body-3 hero-subheadline">
-          全站 15 件代表委售物件皆附完整權狀坪數拆解與實價登錄查詢基礎。如需低調未公開之高總價口袋名單，歡迎直接聯繫預約配對。
+          全站 15 件待售案件皆附完整權狀坪數拆解與實價登錄查詢基礎。如需未公開上網之口袋名單，歡迎直接聯繫配對。
         </p>
       </div>
     </section>
@@ -653,11 +653,11 @@ def build_for_sale(listings: list[dict]) -> str:
         <div id="catalog-empty" class="empty-state" hidden>
           <h2 class="heading-5">沒有符合目前篩選條件的公開物件</h2>
           <p class="body-3 muted-text">
-            部分高資產屋主委託採不公開上架模式。您可以清除條件瀏覽全站作品，或直接填寫理想條件由顧問協助一對一配對。
+            部分高資產屋主委託採不公開上架模式。您可以清除條件瀏覽全部待售案件，或直接填寫理想條件由顧問協助一對一配對。
           </p>
           <div class="result-actions">
             <button id="catalog-empty-reset-btn" class="btn btn-secondary button-sm" type="button">重設全部篩選</button>
-            <a class="btn btn-primary button-sm" href="{prefix}contact/#consult-form">詢問未公開口袋名單</a>
+            <a class="btn btn-primary button-sm" href="{prefix}contact/#consult-form">詢問未公開待售名單</a>
           </div>
         </div>
       </div>
@@ -1093,7 +1093,7 @@ def build_articles_index(articles: list[dict]) -> str:
           <p class="body-3 muted-text">您可以清除搜尋條件瀏覽全部筆記，或直接聯繫簡琛祐針對您的稅務與售屋時程進行一對一試算。</p>
           <div class="result-actions">
             <button id="articles-reset-btn" class="btn btn-secondary button-sm" type="button">顯示全部文章</button>
-            <a class="btn btn-primary button-sm" href="{prefix}contact/#consult-form">預約保密諮詢</a>
+            <a class="btn btn-primary button-sm" href="{prefix}contact/#consult-form">預約一對一諮詢</a>
           </div>
         </div>
       </div>
@@ -1362,11 +1362,11 @@ def build_article_detail(art: dict, all_articles: list[dict]) -> str:
             <span class="caption-3 gold-text">延伸服務</span>
             <h2 class="heading-5">想針對天母住宅評估最新成交區間或安排一對一討論嗎</h2>
             <p class="body-3 muted-text">
-              若您正在評估名下房產出售、換屋或規劃家族長遠配置，歡迎透過 LINE 或保密評估表單與簡琛祐討論。
+              若您正在評估名下房產出售、換屋或規劃家族長遠配置，歡迎透過 LINE 或線上預約表單與簡琛祐討論。
             </p>
             <div class="result-actions">
               <a class="btn btn-primary button-md" href="{prefix}contact/#consult-form">
-                <span>預約免費保密資產評估</span>
+                <span>預約免費行情評估</span>
                 {ARROW_RIGHT_SVG}
               </a>
               <a class="btn btn-secondary button-md" href="https://www.instagram.com/TMD_yogurt/" target="_blank" rel="noopener noreferrer">追蹤天母的優格 IG</a>
@@ -1418,7 +1418,7 @@ def build_contact() -> str:
 
     head = render_head(
         title="聯絡與門市據點｜天母的優格 簡琛祐",
-        description="聯繫簡琛祐（天母的優格）：LINE 一對一保密諮詢、電話 0916 601 973、Email、我要賣屋／我要買屋線上預約，以及圓璽不動產與中信房屋五大門市據點資訊。",
+        description="聯繫簡琛祐（天母的優格）：LINE 一對一諮詢、電話 0916 601 973、Email、我要賣屋／我要買屋線上預約，以及圓璽不動產與中信房屋五大門市據點資訊。",
         canonical="https://lohateve.github.io/contact/",
         og_image="https://lohateve.github.io/assets/images/about/story.webp",
         prefix=prefix,
@@ -1476,7 +1476,7 @@ def build_contact() -> str:
           <span>CONTACT & OFFICES · 中信房屋天母忠誠加盟店</span>
         </p>
         <h1 class="heading-1 hero-title">
-          <span class="hero-line">一對一保密聯繫</span>
+          <span class="hero-line">一對一專人聯繫</span>
           <span class="hero-line">與天母服務據點</span>
         </h1>
         <p class="body-3 hero-subheadline">
@@ -1497,8 +1497,8 @@ def build_contact() -> str:
             <a class="channel-row" href="https://line.me/ti/p/G1rRvflCQE" target="_blank" rel="noopener noreferrer">
               <div class="channel-left">
                 <div>
-                  <p class="body-1">LINE 一對一保密諮詢</p>
-                  <p class="caption-2 muted-text">傳送社區或物件需求立即開啟對話</p>
+                  <p class="body-1">LINE 一對一諮詢</p>
+                  <p class="caption-2 muted-text">傳送物件門牌或買屋需求立即開啟對話</p>
                 </div>
               </div>
               <span class="caption-1 gold-text">加入 LINE</span>
@@ -1563,7 +1563,7 @@ def build_contact() -> str:
           </div>
 
           <form id="valuation-form" novalidate>
-            <input id="consult-mode-input" type="hidden" name="consultMode" value="保密賣屋與資產評估">
+            <input id="consult-mode-input" type="hidden" name="consultMode" value="委託售屋與行情評估">
             <div id="form-status-error" class="form-status-box body-6" role="alert" hidden></div>
 
             <div class="form-grid">
@@ -1580,8 +1580,8 @@ def build_contact() -> str:
               </div>
 
               <div class="field-group field-group--full">
-                <label id="location-field-label" class="title-4" for="property-location">物件路段或社區名稱（必填）</label>
-                <input id="property-location" class="field-input body-3" name="propertyLocation" type="text" placeholder="例：天母忠誠路一段、中山北路七段或長虹天母" required>
+                <label id="location-field-label" class="title-4" for="property-location">物件門牌地址（必填）</label>
+                <input id="property-location" class="field-input body-3" name="propertyLocation" type="text" placeholder="例：台北市士林區忠誠路一段 XX 號 X 樓" required>
                 <p id="error-property-location" class="field-error caption-2" aria-live="polite"></p>
               </div>
 
@@ -1600,8 +1600,9 @@ def build_contact() -> str:
               <div class="field-group">
                 <label class="title-4" for="consult-goal">諮詢需求</label>
                 <select id="consult-goal" class="field-select body-3" name="consultGoal">
-                  <option value="高隱私不公開委託評估" selected>高隱私不公開委託評估</option>
+                  <option value="委託售屋與行情評估" selected>委託售屋與行情評估</option>
                   <option value="先掌握目前天母實價行情">先掌握目前天母實價行情</option>
+                  <option value="低調不公開上網委託">低調不公開上網委託</option>
                   <option value="老屋翻新前先評售屋或自住價值">老屋翻新前先評售屋或自住價值</option>
                   <option value="家族資產配置與稅務時點試算">家族資產配置與稅務時點試算</option>
                   <option value="預約一對一看屋與買方需求配對">預約一對一看屋與買方需求配對</option>
