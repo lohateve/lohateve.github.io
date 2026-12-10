@@ -2522,3 +2522,8 @@ body.article-detail .data-table th:first-child {
     font-size: clamp(1.25rem, 6.4vw, 1.875rem);
   }
 }
+
+body.article-detail .data-table.wrap-first td:first-child,
+body.article-detail .data-table.wrap-first th:first-child {
+  white-space: normal;
+}

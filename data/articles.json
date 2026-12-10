@@ -704,5 +704,897 @@
       "2026 年 12 月 9 日",
       "同一地址"
     ]
+  },
+  {
+    "slug": "boc-second-home-loan-2026-12",
+    "category": "policy",
+    "category_label": "政策與補貼",
+    "title": "央行 12 月 17 日開理監事會 第二戶房貸已放寬到 7 成 換屋的人先看成數 再看利率",
+    "meta_description": "央行12月17日開理監事會，第二戶房貸今年已放寬到7成，用假設試算看升息半碼對月付的影響",
+    "date_display": "2026 年 12 月 6 日",
+    "date_iso": "2026-12-06",
+    "read_time": "約 4 分鐘閱讀",
+    "card_img": "https://lohateve.github.io/assets/images/articles/boc-second-home-loan-2026-12/boc-second-home-loan-2026-12-card.webp",
+    "card_alt": "升息一次、兩次、三次半碼，月付比現在多 966 元、1,941 元、2,925 元",
+    "og_img": "https://lohateve.github.io/assets/images/articles/boc-second-home-loan-2026-12/boc-second-home-loan-2026-12-og.jpg",
+    "summary": "央行12月17日開理監事會，第二戶房貸今年已放寬到7成，用假設試算看升息半碼對月付的影響",
+    "callout": [],
+    "kpis": [],
+    "lead_figure": {
+      "src": "https://lohateve.github.io/assets/images/articles/boc-second-home-loan-2026-12/boc-second-home-loan-2026-12.webp",
+      "alt": "升息半碼月付變化：多 966 元、1,941 元、2,925 元；第 2 戶總價 3,000 萬，貸 6 成自備款 1,200 萬，貸 7 成 900 萬",
+      "width": 1376,
+      "height": 768,
+      "local_src": "../../assets/images/articles/boc-second-home-loan-2026-12/boc-second-home-loan-2026-12.webp"
+    },
+    "sections": [
+      {
+        "heading": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "央行 12 月 17 日開第 4 季理監事會，重貼現率年息 2％，已經連續 10 次沒調"
+          },
+          {
+            "type": "p",
+            "text": "今年 3 月和 9 月，第二戶房貸成數上限從 5 成放寬到 6 成，再放寬到 7 成"
+          },
+          {
+            "type": "p",
+            "text": "換屋的人，這半年能貸的變多了，12 月 17 日要看的是利率會不會升半碼"
+          }
+        ]
+      },
+      {
+        "heading": "現在的貸款條件",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "買房的情況",
+              "貸款成數上限"
+            ],
+            "rows": [
+              [
+                "第 1 戶，名下還沒有房貸",
+                "央行沒有另訂上限，由銀行看收入和信用決定"
+              ],
+              [
+                "第 2 戶，名下已有一筆房貸",
+                "7 成"
+              ],
+              [
+                "第 3 戶以上",
+                "3 成"
+              ],
+              [
+                "高價住宅，台北市 7,000 萬以上",
+                "3 成"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "第 2 戶到高價住宅都沒有寬限期，央行說管制會每一季檢討"
+          }
+        ]
+      },
+      {
+        "heading": "對天母、北投的屋主",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "第 2 戶放寬，最受惠的是手上有舊屋、想換屋自住的買方，這群人這半年的購買力比以前強"
+          },
+          {
+            "type": "p",
+            "text": "有人來問價，先弄清楚三件事，他是第幾戶，舊屋要不要賣，自備款準備好了沒，這三件事決定他能不能走到簽約"
+          },
+          {
+            "type": "p",
+            "text": "房市專家李同榮預測，選後到農曆春節前，成屋交易量會明顯回升，看屋的人變多時，物件資料和開價先準備好，來的人才接得住"
+          }
+        ]
+      },
+      {
+        "heading": "對買方",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "多家金控預期 12 月會升息，惠譽則估台灣今明兩年都不升，央行還沒決定"
+          },
+          {
+            "type": "p",
+            "text": "半碼是 0.125 個百分點，下面用假設的例子算給你看"
+          },
+          {
+            "type": "p",
+            "text": "假設貸款 1,500 萬、30 年、本息均攤，年利率用央行統計 10 月五大銀行新承做購屋貸款平均 2.312％"
+          },
+          {
+            "type": "p",
+            "text": "公式：月付 ＝ 貸款金額 × 月利率 ÷ ［ 1 － （ 1 ＋ 月利率 ）的負 360 次方 ］，月利率 ＝ 年利率 ÷ 12，360 ＝ 30 × 12"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "假設情況",
+              "年利率",
+              "月付",
+              "比現在多"
+            ],
+            "rows": [
+              [
+                "現在",
+                "2.312％",
+                "57,812 元",
+                "0"
+              ],
+              [
+                "升一次半碼",
+                "2.437％",
+                "58,778 元",
+                "966 元"
+              ],
+              [
+                "升兩次半碼",
+                "2.562％",
+                "59,753 元",
+                "1,941 元"
+              ],
+              [
+                "升三次半碼",
+                "2.687％",
+                "60,737 元",
+                "2,925 元"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "再看成數，假設買一間總價 3,000 萬的房子當第 2 戶"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "假設情況",
+              "貸款",
+              "自備款"
+            ],
+            "rows": [
+              [
+                "6 成",
+                "1,800 萬",
+                "1,200 萬"
+              ],
+              [
+                "7 成",
+                "2,100 萬",
+                "900 萬"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "我的看法是，換屋的人先看成數，再看利率，成數從 6 成到 7 成，自備款少準備 300 萬，利率升半碼，月付多不到 1,000 元"
+          },
+          {
+            "type": "p",
+            "text": "7 成是上限，銀行實際貸多少還是看收入和信用，12 月 17 日之前，用 7 成算一次自備款，再用升三次半碼的月付算一次，兩個都過得去，就可以放心看房"
+          },
+          {
+            "type": "p",
+            "text": "央行決定利率那天，你先決定自己睡得著的月付"
+          },
+          {
+            "type": "p",
+            "text": "追蹤我，我是天母的優格",
+            "href": "https://www.instagram.com/TMD_yogurt/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "1. 中央銀行｜中央銀行理監事聯席會議決議新聞稿，2026 年 9 月 17 日 https://www.cbc.gov.tw/tw/dl-227607-940a1ee134084bcba0297e62e779e6bf.html",
+        "url": "https://www.cbc.gov.tw/tw/dl-227607-940a1ee134084bcba0297e62e779e6bf.html",
+        "num": "1."
+      },
+      {
+        "title": "2. 中央銀行｜中央銀行理監事聯席會議決議新聞稿，2026 年 3 月 19 日 https://www.cbc.gov.tw/tw/cp-302-190951-367ba-1.html",
+        "url": "https://www.cbc.gov.tw/tw/cp-302-190951-367ba-1.html",
+        "num": "2."
+      },
+      {
+        "title": "3. 全國法規資料庫（中央銀行）｜中央銀行對金融機構辦理不動產抵押貸款業務規定，2026 年 9 月 17 日修正、9 月 18 日生效 https://www.law.cbc.gov.tw/Law/ShowAllPrint?LawID=LA03B026014&SerialNumber=False",
+        "url": "https://www.law.cbc.gov.tw/Law/ShowAllPrint?LawID=LA03B026014&SerialNumber=False",
+        "num": "3."
+      },
+      {
+        "title": "4. 中央銀行｜央行小學堂 什麼是選擇性信用管制措施，2026 年 11 月 25 日 https://knowledge.cbc.gov.tw/front/explainer/E98BBFDA-09B6-F011-9130-00505694F3B3/BEE1D2D4-0BB6-F011-9130-00505694F3B3",
+        "url": "https://knowledge.cbc.gov.tw/front/explainer/E98BBFDA-09B6-F011-9130-00505694F3B3/BEE1D2D4-0BB6-F011-9130-00505694F3B3",
+        "num": "4."
+      },
+      {
+        "title": "5. 經濟日報｜央行放寬房市信用管制 楊金龍揭未來是否再鬆綁，2026 年 9 月 17 日 https://udn.com/news/story/7238/9761594",
+        "url": "https://udn.com/news/story/7238/9761594",
+        "num": "5."
+      },
+      {
+        "title": "6. TVBS（中央社稿）｜央行12/17恐吹升息風 專家估連升2至3次 房市過熱成關鍵，2026 年 12 月 5 日 https://news.tvbs.com.tw/money/4061136",
+        "url": "https://news.tvbs.com.tw/money/4061136",
+        "num": "6."
+      },
+      {
+        "title": "7. 經濟日報｜第二戶房貸 可望檢討鬆綁，2026 年 11 月 30 日 https://money.udn.com/money/story/5613/9909575",
+        "url": "https://money.udn.com/money/story/5613/9909575",
+        "num": "7."
+      },
+      {
+        "title": "8. 工商時報（今周刊稿）｜房市冷了兩年 選後買氣要回來了？李同榮看9大利多匯聚 預言春節前成交量迎突破，2026 年 12 月 6 日 https://www.ctee.com.tw/news/20261206700009-430601",
+        "url": "https://www.ctee.com.tw/news/20261206700009-430601",
+        "num": "8."
+      },
+      {
+        "title": "9. 中央銀行｜五大銀行新承做放款金額與利率統計（2026 年 10 月，2026 年 11 月 20 日公布） https://cpx.cbc.gov.tw/api/dataapi/Get?FileName=EH45M01",
+        "url": "https://cpx.cbc.gov.tw/api/dataapi/Get?FileName=EH45M01",
+        "num": "9."
+      }
+    ],
+    "sources_heading": "資料來源",
+    "checked_date": "資料查核日期：2026 年 12 月 6 日",
+    "checked_after_sources": true,
+    "nowrap": [
+      "2026 年 12 月 6 日",
+      "0.125 個百分點",
+      "12 月 17 日",
+      "58,778 元",
+      "60,737 元",
+      "59,753 元",
+      "57,812 元",
+      "1,000 元",
+      "1,800 萬",
+      "3,000 萬",
+      "7,000 萬",
+      "2,925 元",
+      "2,100 萬",
+      "1,200 萬",
+      "1,500 萬",
+      "1,941 元",
+      "2.437％",
+      "2.312％",
+      "2.562％",
+      "2.687％",
+      "360 次",
+      "300 萬",
+      "900 萬",
+      "966 元",
+      "第 3 戶",
+      "第 4 季",
+      "第 1 戶",
+      "第 2 戶",
+      "12 月",
+      "17 日",
+      "10 次",
+      "10 月",
+      "30 年",
+      "3 月",
+      "1 戶",
+      "2 戶",
+      "6 成",
+      "3 戶",
+      "3 成",
+      "7 成",
+      "4 季",
+      "5 成",
+      "9 月",
+      "2％"
+    ]
+  },
+  {
+    "slug": "home-land-short-term-tax-2026-q2",
+    "category": "tax",
+    "category_label": "稅務傳承",
+    "title": "2 年內賣房要繳 45％ 第 2 季這筆稅首度掉到 10 億以下 想賣房的人先看持有幾年",
+    "meta_description": "2026 年第 2 季，持有 2 年內賣房的 45％ 房地合一稅額 9.72 億元，是 2.0 上路以來首度不到 10 億，用假設例子算持有幾年差多少",
+    "date_display": "2026 年 12 月 7 日",
+    "date_iso": "2026-12-07",
+    "read_time": "約 4 分鐘閱讀",
+    "card_img": "https://lohateve.github.io/assets/images/articles/home-land-short-term-tax-2026-q2/home-land-short-term-tax-2026-q2-card.webp",
+    "card_alt": "同樣賺 240 萬，持有 1 年半房地合一稅 108 萬、3 年 84 萬、7 年 48 萬，6 年符合自住條件為 0",
+    "og_img": "https://lohateve.github.io/assets/images/articles/home-land-short-term-tax-2026-q2/home-land-short-term-tax-2026-q2-og.jpg",
+    "summary": "2026 年第 2 季，持有 2 年內賣房的 45％ 房地合一稅額 9.72 億元，是 2.0 上路以來首度不到 10 億，用假設例子算持有幾年差多少",
+    "callout": [],
+    "kpis": [],
+    "lead_figure": {
+      "src": "https://lohateve.github.io/assets/images/articles/home-land-short-term-tax-2026-q2/home-land-short-term-tax-2026-q2.webp",
+      "alt": "同樣賺 240 萬，持有 1 年半房地合一稅 108 萬、3 年 84 萬、7 年 48 萬，6 年符合自住條件為 0",
+      "width": 1376,
+      "height": 768,
+      "local_src": "../../assets/images/articles/home-land-short-term-tax-2026-q2/home-land-short-term-tax-2026-q2.webp"
+    },
+    "sections": [
+      {
+        "heading": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "財政部統計，2026 年第 2 季，個人房地合一稅裡持有 2 年內賣房、適用 45％ 的應納稅額是 9.72 億元"
+          },
+          {
+            "type": "p",
+            "text": "2021 年 7 月 1 日房地合一稅 2.0 上路以來，這是第一次單季不到 10 億元，前一季是 11.99 億元"
+          },
+          {
+            "type": "p",
+            "text": "2 年內轉手還賺到錢的人變少了，想賣房的人要看的是持有幾年，稅率的階梯就在 2 年和 5 年"
+          }
+        ]
+      },
+      {
+        "heading": "稅率怎麼分",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "以下是住在台灣境內的個人，賣的是 2016 年 1 月 1 日以後取得的房子"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "持有期間",
+              "稅率"
+            ],
+            "rows": [
+              [
+                "2 年以內",
+                "45％"
+              ],
+              [
+                "超過 2 年到 5 年",
+                "35％"
+              ],
+              [
+                "超過 5 年到 10 年",
+                "20％"
+              ],
+              [
+                "超過 10 年",
+                "15％"
+              ],
+              [
+                "自住，本人、配偶或未成年子女設籍並居住連續滿 6 年",
+                "課稅所得 400 萬以內免稅，超過的部分 10％"
+              ]
+            ],
+            "wrap_first": true
+          },
+          {
+            "type": "p",
+            "text": "調職、非自願離職等財政部公告的非自願因素，持有 5 年以下，稅率 20％"
+          },
+          {
+            "type": "p",
+            "text": "這季的 9.72 億元，只占當季個人房地合一稅 145.87 億元的 6.66％"
+          },
+          {
+            "type": "p",
+            "text": "報導推估，2 年內賣房適用 45％ 的案子，單筆平均獲利 2024 年是 132.51 萬元，2026 年上半年降到近 107 萬元"
+          }
+        ]
+      },
+      {
+        "heading": "對天母、北投的屋主",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "想賣房的人，先算自己持有幾年，跨過 2 年和 5 年，稅就差一截"
+          },
+          {
+            "type": "p",
+            "text": "下面用假設的例子算給你看"
+          },
+          {
+            "type": "p",
+            "text": "假設買價 2,000 萬，賣價 2,300 萬，仲介費、代書費這類費用 40 萬，土地漲價總數額 20 萬"
+          },
+          {
+            "type": "p",
+            "text": "土地漲價總數額是算土地增值稅用的數字，土地增值稅另外繳，不在下面的算式裡"
+          },
+          {
+            "type": "p",
+            "text": "公式：應稅所得 ＝ 賣價 － 買價 － 費用 － 土地漲價總數額 ＝ 2,300 － 2,000 － 40 － 20 ＝ 240 萬，房地合一稅 ＝ 應稅所得 × 稅率"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "假設持有多久",
+              "稅率",
+              "要繳的房地合一稅"
+            ],
+            "rows": [
+              [
+                "1 年半",
+                "45％",
+                "108 萬"
+              ],
+              [
+                "3 年",
+                "35％",
+                "84 萬"
+              ],
+              [
+                "7 年",
+                "20％",
+                "48 萬"
+              ],
+              [
+                "6 年，符合自住條件",
+                "400 萬以內免稅",
+                "0"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "自住那一列要同時符合三件事，連續滿 6 年設籍、持有、居住，前 6 年沒有出租或營業，6 年內沒用過這個優惠"
+          },
+          {
+            "type": "p",
+            "text": "持有期間從哪天起算，賣之前跟地政士或國稅局確認一次"
+          }
+        ]
+      },
+      {
+        "heading": "對買方",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "高力國際的黃舒衛說，短期交易的投資客現在出場困難，獲利也被壓縮"
+          },
+          {
+            "type": "p",
+            "text": "信義房屋的曾敬德認為，房價沒有一路往上衝，長期來看對房市是健康的"
+          },
+          {
+            "type": "p",
+            "text": "你自己買房，也適用同一張稅率表，買了 2 年內賣，賺到的要繳 45％"
+          },
+          {
+            "type": "p",
+            "text": "買房就用住的來算，設籍住滿 6 年，賺到的 400 萬以內免稅，住得舒服，稅也輕"
+          }
+        ]
+      },
+      {
+        "heading": "我的看法",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "賣房最值得先做的功課，是算好持有期間"
+          },
+          {
+            "type": "p",
+            "text": "同樣賺 240 萬，持有 1 年半和持有 3 年，稅差 24 萬，這 24 萬靠等時間就能省下來"
+          },
+          {
+            "type": "p",
+            "text": "等不等得起，看你的貸款和生活安排，先算過這一張表，再決定哪一天賣"
+          },
+          {
+            "type": "p",
+            "text": "賣房子之前，先翻一下日曆，稅率比誰都在意日子"
+          },
+          {
+            "type": "p",
+            "text": "追蹤我，我是天母的優格",
+            "href": "https://www.instagram.com/TMD_yogurt/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "1. 財政部財政資訊中心｜表3-21 個人房地合一課徵所得稅件數及應納稅額統計表（2026 年第 2 季 45％ 應納稅額 972 百萬元，當季合計 14,587 百萬元，第 1 季 1,199 百萬元） https://service.mof.gov.tw/public/Data/statistic/index/11509/83210.pdf",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/index/11509/83210.pdf",
+        "num": "1."
+      },
+      {
+        "title": "2. 自由時報（Yahoo 奇摩股市轉載）｜房市投機歹賺1》2年內買賣獲利大減 首度單季不到10億元，2026 年 12 月 5 日 https://tw.stock.yahoo.com/news/%E6%88%BF%E5%B8%82%E6%8A%95%E6%A9%9F%E6%AD%B9%E8%B3%BA1-2%E5%B9%B4%E5%85%A7%E8%B2%B7%E8%B3%A3%E7%8D%B2%E5%88%A9%E5%A4%A7%E6%B8%9B-%E9%A6%96%E5%BA%A6%E5%96%AE%E5%AD%A3%E4%B8%8D%E5%88%B010%E5%84%84%E5%85%83-233000363.html",
+        "url": "https://tw.stock.yahoo.com/news/%E6%88%BF%E5%B8%82%E6%8A%95%E6%A9%9F%E6%AD%B9%E8%B3%BA1-2%E5%B9%B4%E5%85%A7%E8%B2%B7%E8%B3%A3%E7%8D%B2%E5%88%A9%E5%A4%A7%E6%B8%9B-%E9%A6%96%E5%BA%A6%E5%96%AE%E5%AD%A3%E4%B8%8D%E5%88%B010%E5%84%84%E5%85%83-233000363.html",
+        "num": "2."
+      },
+      {
+        "title": "3. 全國法規資料庫（法務部）｜所得稅法第 14-4 條 https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340003&flno=14-4",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340003&flno=14-4",
+        "num": "3."
+      },
+      {
+        "title": "4. 全國法規資料庫（法務部）｜所得稅法第 4-4 條 https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340003&flno=4-4",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340003&flno=4-4",
+        "num": "4."
+      },
+      {
+        "title": "5. 全國法規資料庫（法務部）｜所得稅法第 4-5 條 https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340003&flno=4-5",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340003&flno=4-5",
+        "num": "5."
+      },
+      {
+        "title": "6. 財政部｜房地合一稅改革重點（2021 年 7 月 1 日起適用 2.0） https://www.mof.gov.tw/houseandland/multiplehtml/b059144336e54b11baba75a3468828ac",
+        "url": "https://www.mof.gov.tw/houseandland/multiplehtml/b059144336e54b11baba75a3468828ac",
+        "num": "6."
+      },
+      {
+        "title": "7. 財政部稅務入口網｜自住房地租稅優惠的適用條件 https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/house-tax-and-land-tax-consolidation-question/zVYM8j0",
+        "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/house-tax-and-land-tax-consolidation-question/zVYM8j0",
+        "num": "7."
+      }
+    ],
+    "sources_heading": "資料來源",
+    "checked_date": "資料查核日期：2026 年 12 月 7 日",
+    "checked_after_sources": true,
+    "nowrap": [
+      "2026 年 12 月 7 日",
+      "2016 年 1 月 1 日",
+      "2021 年 7 月 1 日",
+      "2016 年 1 月",
+      "2021 年 7 月",
+      "掉到 10 億以下",
+      "145.87 億元",
+      "132.51 萬元",
+      "11.99 億元",
+      "2,000 萬",
+      "7 月 1 日",
+      "1 月 1 日",
+      "2,300 萬",
+      "9.72 億元",
+      "2016 年",
+      "2021 年",
+      "2026 年",
+      "2024 年",
+      "107 萬元",
+      "10 億元",
+      "240 萬",
+      "6.66％",
+      "400 萬",
+      "第 2 季",
+      "108 萬",
+      "10 億",
+      "48 萬",
+      "20 萬",
+      "40 萬",
+      "84 萬",
+      "1 年半",
+      "24 萬",
+      "10 年",
+      "45％",
+      "2 年",
+      "5 年",
+      "10％",
+      "7 年",
+      "15％",
+      "35％",
+      "3 年",
+      "1 日",
+      "7 月",
+      "6 年",
+      "2 季",
+      "1 月",
+      "20％"
+    ]
+  },
+  {
+    "slug": "gift-within-two-years-estate",
+    "category": "tax",
+    "category_label": "稅務傳承",
+    "title": "贈與稅繳了 死亡前 2 年內送給家人的財產還要算回遺產 已繳的贈與稅可在限額內扣抵",
+    "meta_description": "北區國稅局提醒，死亡前2年內贈與配偶、子女等特定親屬的財產要併入遺產課稅，已繳的贈與稅可在限額內扣抵，用假設房子例子算給你看",
+    "date_display": "2026 年 12 月 8 日",
+    "date_iso": "2026-12-08",
+    "read_time": "約 4 分鐘閱讀",
+    "card_img": "https://lohateve.github.io/assets/images/articles/gift-within-two-years-estate/gift-within-two-years-estate-card.webp",
+    "card_alt": "遺產稅 266.7 萬元，併入送給兒子的房子後 466.7 萬元，扣抵已繳的 80 萬後 386.7 萬元",
+    "og_img": "https://lohateve.github.io/assets/images/articles/gift-within-two-years-estate/gift-within-two-years-estate-og.jpg",
+    "summary": "北區國稅局提醒，死亡前2年內贈與配偶、子女等特定親屬的財產要併入遺產課稅，已繳的贈與稅可在限額內扣抵，用假設房子例子算給你看",
+    "callout": [],
+    "kpis": [],
+    "lead_figure": {
+      "src": "https://lohateve.github.io/assets/images/articles/gift-within-two-years-estate/gift-within-two-years-estate.webp",
+      "alt": "遺產總額 4,000 萬元與 6,000 萬元，遺產稅 266.7 萬元、466.7 萬元，扣抵已繳的 80 萬後 386.7 萬元",
+      "width": 1376,
+      "height": 768,
+      "local_src": "../../assets/images/articles/gift-within-two-years-estate/gift-within-two-years-estate.webp"
+    },
+    "sections": [
+      {
+        "heading": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "北區國稅局提醒，被繼承人死亡前 2 年內，贈與給配偶、子女等特定親屬的財產，就算已經繳過贈與稅，還是要併入遺產總額，一起計算遺產稅"
+          },
+          {
+            "type": "p",
+            "text": "先前繳的贈與稅和土地增值稅，可以連同利息，在限額內從遺產稅裡扣掉"
+          },
+          {
+            "type": "p",
+            "text": "想趁生前把房子過戶給孩子的屋主，除了看過戶當天的稅，也要記得這個 2 年"
+          }
+        ]
+      },
+      {
+        "heading": "哪些人算特定親屬",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "依遺產及贈與稅法第 15 條，死亡前 2 年內贈與下面這些人的財產，會被視為被繼承人的遺產"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "受贈的人",
+              "例如"
+            ],
+            "rows": [
+              [
+                "被繼承人的配偶",
+                "先生、太太"
+              ],
+              [
+                "民法規定的各順序繼承人",
+                "子女、孫子女、父母、兄弟姊妹、祖父母"
+              ],
+              [
+                "這些繼承人的配偶",
+                "媳婦、女婿"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "夫妻之間互相贈與，依第 20 條不計入贈與總額，當時不用繳贈與稅，可是配偶也在第 15 條的名單裡，死亡前 2 年內送給配偶的財產，一樣要併入遺產"
+          },
+          {
+            "type": "p",
+            "text": "國稅局舉了一個例子，陳先生在 2026 年 3 月 12 日過世，生前在 2024 年 5 月 15 日贈與妻子現金 3,000 萬元，另外贈與兩個兒子和媳婦共 2,244 萬元，並繳了贈與稅 200 萬元"
+          },
+          {
+            "type": "p",
+            "text": "他過世時名下另有 8,000 萬元財產，只算這 8,000 萬元，遺產稅是 598 萬 5,500 元，把 2 年內贈與的財產併入後，遺產稅變成 1,385 萬 1,500 元"
+          },
+          {
+            "type": "p",
+            "text": "先前繳的贈與稅 200 萬元加上利息 7 萬 457 元，可以扣抵，扣完要繳 1,178 萬 1,043 元"
+          }
+        ]
+      },
+      {
+        "heading": "對天母、北投的屋主",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "遺產稅算房子的價值，土地看公告土地現值，房屋看評定標準價格，不用市價"
+          },
+          {
+            "type": "p",
+            "text": "死亡前 2 年內送出去的房子，併入遺產時，原則上用過世那天的公告土地現值和房屋評定標準價格"
+          },
+          {
+            "type": "p",
+            "text": "孩子如果在父母過世前已經把這塊地轉手，土地就改用贈與當時的公告土地現值"
+          },
+          {
+            "type": "p",
+            "text": "遺產稅用哪一年的免稅額，看過世那天，今年 115 年過世用 1,333 萬元，明年 116 年過世用 1,492 萬元",
+            "links": [
+              {
+                "text": "今年 115 年過世用 1,333 萬元，明年 116 年過世用 1,492 萬元",
+                "href": "../estate-gift-tax-2027/"
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "下面用假設的例子算給你看"
+          },
+          {
+            "type": "p",
+            "text": "假設爸爸在 115 年過世，適用免稅額 1,333 萬元，沒有其他扣除額"
+          },
+          {
+            "type": "p",
+            "text": "假設過世時名下財產，按過世那天的價值合計 4,000 萬元"
+          },
+          {
+            "type": "p",
+            "text": "假設 1 年前爸爸把一間房子贈與給兒子，兒子一直留著，這間房子按過世那天的公告土地現值加房屋評定標準價格合計 2,000 萬元"
+          },
+          {
+            "type": "p",
+            "text": "假設贈與時已繳的贈與稅和土地增值稅，連同利息合計 80 萬元"
+          },
+          {
+            "type": "p",
+            "text": "公式：課稅遺產淨額 ＝ 遺產總額 － 免稅額，本例兩個情況都在 5,621 萬元以下，遺產稅 ＝ 課稅遺產淨額 × 10％"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "假設情況",
+              "遺產總額",
+              "課稅遺產淨額",
+              "遺產稅"
+            ],
+            "rows": [
+              [
+                "只算過世時名下財產",
+                "4,000 萬元",
+                "4,000 － 1,333 ＝ 2,667 萬元",
+                "266.7 萬元"
+              ],
+              [
+                "併入送給兒子的房子",
+                "6,000 萬元",
+                "6,000 － 1,333 ＝ 4,667 萬元",
+                "466.7 萬元"
+              ],
+              [
+                "併入後增加",
+                "2,000 萬元",
+                "2,000 萬元",
+                "200 萬元"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "已繳的 80 萬元比增加的 200 萬元少，可以全部扣抵，扣完遺產稅是 466.7 － 80 ＝ 386.7 萬元"
+          },
+          {
+            "type": "p",
+            "text": "扣抵的上限，就是併入贈與財產後增加的遺產稅，這裡是 200 萬元"
+          }
+        ]
+      },
+      {
+        "heading": "對家人",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "辦遺產稅申報時，回頭看過世前 2 年內，家裡有沒有把房子、土地或現金轉給配偶、子女這些人"
+          },
+          {
+            "type": "p",
+            "text": "不管當時有沒有申報贈與稅，只要受贈的人符合名單，都要一起申報"
+          },
+          {
+            "type": "p",
+            "text": "併入的贈與財產，按它占遺產總額的比例算出來的遺產稅，由拿到財產的受贈人負責繳，而且只在拿到的財產範圍內負責"
+          }
+        ]
+      },
+      {
+        "heading": "我的看法",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "生前把房子過戶給孩子，名字換了，2 年內這筆財產在遺產稅上還會被算回來"
+          },
+          {
+            "type": "p",
+            "text": "已經繳的贈與稅和土地增值稅可以扣，但扣的上限是併入後多出來的遺產稅"
+          },
+          {
+            "type": "p",
+            "text": "所以安排過戶之前，除了算過戶當天的稅，也把贈與的日期和對象記下來，家人之後申報遺產稅，就能直接找到這些紀錄，已繳的稅也不會漏掉扣抵"
+          },
+          {
+            "type": "p",
+            "text": "名字可以先換，遺產稅會記得來看這兩年"
+          },
+          {
+            "type": "p",
+            "text": "追蹤我，我是天母的優格",
+            "href": "https://www.instagram.com/TMD_yogurt/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "1. 自由時報 地產天下｜贈與稅繳了照樣要算遺產 父親生前贈與5244萬 家人仍需繳千萬稅，2026 年 12 月 7 日 https://estate.ltn.com.tw/article/29583",
+        "url": "https://estate.ltn.com.tw/article/29583",
+        "num": "1."
+      },
+      {
+        "title": "2. 全國法規資料庫（法務部）｜遺產及贈與稅法第 6 條、第 10 條、第 11 條、第 15 條、第 20 條 https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340072",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340072",
+        "num": "2."
+      },
+      {
+        "title": "3. 全國法規資料庫（法務部）｜遺產及贈與稅法施行細則第 6 條 https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340073",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340073",
+        "num": "3."
+      },
+      {
+        "title": "4. 全國法規資料庫（法務部）｜民法第 1138 條、第 1140 條 https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+        "num": "4."
+      },
+      {
+        "title": "5. 行政院公報｜財政部公告 115 年發生之繼承或贈與案件適用之免稅額、扣除額及課稅級距金額，2025 年 11 月 27 日 https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031225/ch04/type3/gov30/num11/Eg.htm",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031225/ch04/type3/gov30/num11/Eg.htm",
+        "num": "5."
+      },
+      {
+        "title": "6. 行政院公報｜財政部公告 116 年發生之繼承或贈與案件適用之免稅額、扣除額及課稅級距金額，2026 年 12 月 1 日 https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch04/type3/gov30/num5/Eg.htm",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch04/type3/gov30/num5/Eg.htm",
+        "num": "6."
+      },
+      {
+        "title": "7. 財政部稅務入口網｜3414 死亡前2年內贈與他人之財產，應否合併申報課徵遺產稅 https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/estate-tax/calculation/5kr5oYY",
+        "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/estate-tax/calculation/5kr5oYY",
+        "num": "7."
+      },
+      {
+        "title": "8. 財政部主管法規共用系統｜死亡前2年內贈與土地於被繼承人死亡前受贈人已移轉所有者其價值之計算以贈與時之公告現值為準，台財稅第0900453078號令 https://law-out.mof.gov.tw/LawContent.aspx?id=GL006765",
+        "url": "https://law-out.mof.gov.tw/LawContent.aspx?id=GL006765",
+        "num": "8."
+      }
+    ],
+    "sources_heading": "資料來源",
+    "checked_date": "資料查核日期：2026 年 12 月 8 日",
+    "checked_after_sources": true,
+    "nowrap": [
+      "2026 年 3 月 12 日",
+      "2024 年 5 月 15 日",
+      "2026 年 12 月 8 日",
+      "2026 年 3 月",
+      "2024 年 5 月",
+      "466.7 萬元",
+      "2,244 萬元",
+      "3 月 12 日",
+      "266.7 萬元",
+      "3,000 萬元",
+      "5,621 萬元",
+      "5 月 15 日",
+      "386.7 萬元",
+      "8,000 萬元",
+      "2,000 萬元",
+      "4,667 萬元",
+      "1,492 萬元",
+      "4,000 萬元",
+      "6,000 萬元",
+      "死亡前 2 年內",
+      "2,667 萬元",
+      "1,333 萬元",
+      "1,043 元",
+      "5,500 元",
+      "1,500 元",
+      "1,385 萬",
+      "1,178 萬",
+      "第 20 條",
+      "第 15 條",
+      "2024 年",
+      "2026 年",
+      "200 萬元",
+      "457 元",
+      "598 萬",
+      "80 萬元",
+      "116 年",
+      "115 年",
+      "15 日",
+      "12 日",
+      "1 年",
+      "7 萬",
+      "3 月",
+      "2 年",
+      "10％",
+      "5 月"
+    ],
+    "title_wbr": [
+      "送給家人的財產|還要算回遺產"
+    ]
   }
 ]

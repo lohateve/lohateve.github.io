@@ -249,7 +249,46 @@ def render_footer(prefix: str) -> str:
 </html>"""
 
 
-def update_index_html() -> None:
+def home_article_card(art: dict) -> str:
+    saved = list(_NW_UNITS)
+    set_nw_units(art)
+    try:
+        return f"""            <article class="article-card">
+              <a href="articles/{art['slug']}/">
+                <img class="article-img" src="{esc(art['card_img'])}" alt="{esc(art['card_alt'])}" width="800" height="450" loading="lazy">
+              </a>
+              <div class="article-body">
+                <p class="caption-4 gold-text mono-num">{esc(art['date_display'])} · {esc(art['read_time'])}</p>
+                <h3 class="title-2"><a href="articles/{art['slug']}/">{esc_nw(art['title'])}</a></h3>
+                <p class="body-6 muted-text">{esc_nw(art['summary'])}</p>
+              </div>
+            </article>"""
+    finally:
+        set_nw_units({"nowrap": saved})
+
+
+def reorder_home_articles(content: str, articles: list[dict]) -> str:
+    """Keep existing home cards as they are, add cards for new articles, order newest first."""
+    marker = content.find("6D: Real Market")
+    start = content.find('<div class="articles-grid">', marker)
+    end_tag = "</article>\n          </div>"
+    end = content.find(end_tag, start)
+    if marker < 0 or start < 0 or end < 0:
+        raise SystemExit("home articles grid not found")
+    end += len("</article>")
+    inner = content[start + len('<div class="articles-grid">'):end]
+    cards = {}
+    for m in re.finditer(r'<article class="article-card">.*?</article>', inner, flags=re.DOTALL):
+        slug = re.search(r'href="articles/([^/"]+)/"', m.group(0)).group(1)
+        cards[slug] = m.group(0)
+    ordered = []
+    for art in articles:  # already newest first
+        ordered.append(cards.get(art["slug"]) or home_article_card(art))
+    body = "\n\n            ".join(ordered)
+    return content[:start] + '<div class="articles-grid">\n            ' + body + content[end:]
+
+
+def update_index_html(articles: list[dict] | None = None) -> None:
     index_path = BASE_DIR / "index.html"
     content = index_path.read_text(encoding="utf-8")
     replacements = [
@@ -270,6 +309,8 @@ def update_index_html() -> None:
     # Because https://lohateve.github.io/articles/ became articles/,
     # https://lohateve.github.io/articles/estate-gift-tax-2027/ became articles/estate-gift-tax-2027/!
     # Wait: check JSON-LD image URLs: story.webp uses /assets/images/..., not /about/. So no collision.
+    if articles:
+        content = reorder_home_articles(content, articles)
     index_path.write_text(content, encoding="utf-8")
 
 
@@ -1015,7 +1056,7 @@ def _render_article_card(art: dict, link_prefix: str) -> str:
                   <span class="caption-4 gold-text mono-num">{esc(art['date_display'])}</span>
                 </div>
                 <h2 class="title-2"><a href="{link_prefix}{slug}/">{esc_nw(art['title'])}</a></h2>
-                <p class="body-6 muted-text">{esc(art['summary'])}</p>
+                <p class="body-6 muted-text">{esc_nw(art['summary'])}</p>
                 <p class="caption-4 subtle-text">{esc(art['read_time'])}</p>
               </div>
             </article>"""
@@ -1115,7 +1156,7 @@ def render_table(tbl: dict) -> str:
     if tbl.get("caption"):
         cap = f'\n              <caption class="caption-2 muted-text" style="text-align:left; padding: var(--space-75) var(--space-100);">{esc(tbl["caption"])}</caption>'
     return f"""            <div class="data-table-wrap">
-              <table class="data-table">{cap}
+              <table class="data-table{' wrap-first' if tbl.get('wrap_first') else ''}">{cap}
                 <thead>
                   <tr>{ths}</tr>
                 </thead>
@@ -1151,8 +1192,36 @@ def render_block(blk: dict) -> str:
                 f'            <p class="{cls}"><a class="article-inline-link" href="{esc(blk["href"])}"'
                 f' target="_blank" rel="noopener noreferrer">{esc_nw(blk["text"])}</a></p>'
             )
+        if blk.get("links"):
+            text = blk["text"]
+            spans = []
+            for lk in blk["links"]:
+                i = text.find(lk["text"])
+                if i < 0:
+                    raise ValueError(f"link text not found: {lk['text']}")
+                spans.append((i, i + len(lk["text"]), lk["href"]))
+            spans.sort()
+            out, pos = [], 0
+            for a, b, href in spans:
+                out.append(esc_nw(text[pos:a]))
+                out.append(f'<a class="article-inline-link" href="{esc(href)}">{esc_nw(text[a:b])}</a>')
+                pos = b
+            out.append(esc_nw(text[pos:]))
+            return f'            <p class="{cls}">{"".join(out)}</p>'
         return f'            <p class="{cls}">{esc_nw(blk["text"])}</p>'
     raise ValueError(f"unknown block type {blk['type']}")
+
+
+def title_with_breaks(art: dict) -> str:
+    """Title with optional <wbr> break points ("before|after") so a long unbroken run can wrap on phones."""
+    out = esc_nw(art["title"])
+    for spec in art.get("title_wbr") or []:
+        a, b = spec.split("|")
+        needle = esc(a) + esc(b)
+        if out.count(needle) != 1:
+            raise ValueError(f"title_wbr point not found once: {spec}")
+        out = out.replace(needle, esc(a) + "<wbr>" + esc(b))
+    return out
 
 
 def build_article_detail(art: dict, all_articles: list[dict]) -> str:
@@ -1344,7 +1413,7 @@ def build_article_detail(art: dict, all_articles: list[dict]) -> str:
           <span class="caption-2 muted-text mono-num">{esc(art['date_display'])} · {esc(art['read_time'])}</span>
         </div>
         <h1 class="heading-2 hero-title">
-          <span class="hero-line">{esc_nw(art['title'])}</span>
+          <span class="hero-line">{title_with_breaks(art)}</span>
         </h1>
         <p class="caption-1 gold-text">作者：簡琛祐（STORY｜天母的優格）</p>
 {lead_html}      </div>
@@ -1719,6 +1788,8 @@ def build_sitemap(listings: list[dict], articles: list[dict]) -> str:
 
 def strip_visible_text(raw_html: str) -> str:
     cleaned = re.sub(r"<!--.*?-->", " ", raw_html, flags=re.DOTALL)
+    # Source lists keep the draft's raw URLs word for word, so their hyphens are not style text.
+    cleaned = re.sub(r'<ul class="source-list">.*?</ul>', " ", cleaned, flags=re.DOTALL)
     cleaned = re.sub(r"<script\b[^>]*>.*?</script>", " ", cleaned, flags=re.DOTALL | re.IGNORECASE)
     cleaned = re.sub(r"<style\b[^>]*>.*?</style>", " ", cleaned, flags=re.DOTALL | re.IGNORECASE)
     # Remove head content completely
@@ -1808,9 +1879,11 @@ def verify_site(listings: list[dict], articles: list[dict]) -> int:
 def main() -> int:
     listings = json.loads((DATA_DIR / "listings.json").read_text(encoding="utf-8"))
     articles = json.loads((DATA_DIR / "articles.json").read_text(encoding="utf-8"))
+    # Newest article first everywhere (list page in every filter tab, home cards, related cards).
+    articles.sort(key=lambda a: a["date_iso"], reverse=True)
 
     # Update root pages
-    update_index_html()
+    update_index_html(articles)
     (BASE_DIR / "404.html").write_text(build_404(), encoding="utf-8")
 
     # Core pages
