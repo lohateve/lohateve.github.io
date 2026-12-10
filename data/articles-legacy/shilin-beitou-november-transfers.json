@@ -1,0 +1,107 @@
+{
+  "slug": "shilin-beitou-november-transfers",
+  "category": "market",
+  "category_label": "區域與移轉數據",
+  "title": "士林 11 月買賣移轉 159 棟年增 59％，過戶數字跟上北士科",
+  "meta_description": "北市 11 月移轉 1,793 棟年增 2.8%，士林從 100 棟增到 159 棟、年增 59%。",
+  "date_display": "2026 年 12 月 5 日",
+  "date_iso": "2026-12-05",
+  "read_time": "約 2 分鐘閱讀",
+  "card_img": "/assets/images/articles/shilin-beitou-november-transfers/shilin-transfers-card.webp",
+  "card_alt": "士林區 11 月建物買賣移轉從 100 棟增至 159 棟，年增 59％；台北市 11 月 1,793 棟，年增 2.8％",
+  "og_img": "/assets/images/articles/shilin-beitou-november-transfers/shilin-transfers-og.jpg",
+  "summary": "北市 11 月移轉年增 2.8%，士林單月從 100 棟攀升至 159 棟，從實際過戶數據解讀區域買氣。",
+  "callout": [
+    "台北市 11 月建物買賣移轉 1,793 棟，比去年同月多 2.8％。",
+    "士林區從去年 11 月的 100 棟走到 159 棟，年增 59％，是 12 區裡最高的。",
+    "北投區今年前 11 月累計年增超過 2 成，這是成交已經走進地政事務所的訊號。",
+    "輝達是 2025 年 5 月 19 日宣布海外總部落在北投士林，2026 年 2 月 11 日和市府簽地上權契約，12 月 3 日地下連續壁通過都審，從簽約走到要開始蓋。",
+    "買賣移轉是過戶登記，通常比簽約晚一兩個月，11 月這一筆，多半是 9、10 月就談成的案子。",
+    "台北市不動產仲介公會理事長蘇金城認為，士林這次年增，可能和北投士林科技園區的前景有關。"
+  ],
+  "kpis": [
+    {
+      "label": "士林區 11 月買賣移轉棟數",
+      "value": "159 棟",
+      "detail": "去年同期 100 棟 · 年增 59％（全市 12 區最高）"
+    },
+    {
+      "label": "台北市 11 月買賣移轉總數",
+      "value": "1,793 棟",
+      "detail": "比去年同月增加 2.8％"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "數據解讀與圖表重點",
+      "paragraphs": [
+        "移轉棟數是真正走進地政事務所辦理過戶登記的成交紀錄，相較於網路傳聞或媒體推估，更能看出實際的資金與交易流向。"
+      ],
+      "figure": {
+        "src": "/assets/images/articles/shilin-beitou-november-transfers/shilin-transfers.webp",
+        "alt": "士林區 11 月建物買賣移轉從 100 棟增至 159 棟，年增 59％；台北市 11 月 1,793 棟，年增 2.8％",
+        "caption": "士林區與台北市 11 月建物買賣移轉比較圖"
+      },
+      "tables": []
+    },
+    {
+      "heading": "對天母、北投的屋主",
+      "paragraphs": [
+        "可以把 11 月這筆過戶量，當成社區成交有在走的訊號，再拿同社區最近的實價，對自己的開價。"
+      ],
+      "tables": []
+    },
+    {
+      "heading": "對買方",
+      "paragraphs": [
+        "看屋時記得，11 月的移轉是前一兩個月談成的過戶，12 月 3 日連續壁過都審，是工程往前走的里程碑，兩件事都要放進判斷裡。",
+        "同一個 11 月，全台多家房仲統計的成交量是月減的，接下來利率怎麼走，是市場在看的變數，央行 12 月也有理監事會。消息走得快，過戶是把它寫進地政事務所的那一步。"
+      ],
+      "related_link": {
+        "label": "延伸閱讀：輝達北士科地下連續壁 12 月 3 日過都審 從簽約走到要開始蓋",
+        "href": "../nvidia-beitou-shilin/"
+      },
+      "tables": []
+    }
+  ],
+  "sources": [
+    {
+      "title": "住展雜誌｜北市前 11 月移轉量創近 10 年第 3 低，房仲公會揭後市 2 大變數（2026 年 12 月 4 日）",
+      "url": "https://www.myhousing.com.tw/n/n01/north-taiwan/taipei-city-estate/316171/"
+    },
+    {
+      "title": "經濟日報｜選後台北房市會好？公會示警：升息、台幣貶值壓力恐來襲（2026 年 12 月 4 日）",
+      "url": "https://money.udn.com/money/story/5621/9919526"
+    },
+    {
+      "title": "鉅亨網｜北市 11 月買賣移轉棟數年增月減 未來房市變數在利率及匯率壓力（2026 年 12 月 4 日）",
+      "url": "https://news.cnyes.com/news/id/6680172"
+    },
+    {
+      "title": "鏡週刊｜年底購屋旺季統計與台股連動報導（2026 年 12 月 4 日）",
+      "url": "https://www.mirrormedia.mg/story/20261204-183mon-154516"
+    },
+    {
+      "title": "經濟日報｜不動產放款集中度探 20 年新低 房貸是否鬆綁受關注（2026 年 11 月 30 日）",
+      "url": "https://money.udn.com/money/story/5613/9909574"
+    },
+    {
+      "title": "中央社（聯合新聞網轉載）｜輝達北士科總部地下連續壁都審通過 估明年動工（2026 年 12 月 3 日）",
+      "url": "https://udn.com/news/story/7238/9918028"
+    },
+    {
+      "title": "中央社｜黃仁勳親揭輝達海外總部 取名「星群」降落北士科（2025 年 5 月 19 日）",
+      "url": "https://www.cna.com.tw/news/afe/202505190204.aspx"
+    },
+    {
+      "title": "臺北市政府｜北市府與輝達完成簽約 蔣萬安：臺北就是輝達的家（2026 年 2 月 11 日）",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=A777DD3DF2EFF93F&sms=72544237BBE4C5F6"
+    }
+  ],
+  "checked_date": "資料查核日期：2026 年 12 月 5 日",
+  "home_card": {
+    "alt": "士林區 11 月建物買賣移轉棟數年增 59％ 與台北市整體比較圖表",
+    "width": 800,
+    "height": 450
+  }
+}

@@ -8,6 +8,12 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from content_loader import ContentError, load_articles, load_home, load_listings  # noqa: E402
+
+# Number of listings currently for sale (set in main from the data files).
+ACTIVE_COUNT = 0
+
 ARROW_RIGHT_SVG = (
     '<svg class="icon-svg" viewBox="0 0 256 256" fill="none" stroke="currentColor" '
     'stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
@@ -250,12 +256,13 @@ def render_footer(prefix: str) -> str:
 
 
 def home_article_card(art: dict) -> str:
+    hc = art.get("home_card") or {}
     saved = list(_NW_UNITS)
     set_nw_units(art)
     try:
         return f"""            <article class="article-card">
               <a href="articles/{art['slug']}/">
-                <img class="article-img" src="{esc(art['card_img'])}" alt="{esc(art['card_alt'])}" width="800" height="450" loading="lazy">
+                <img class="article-img" src="{esc(art['card_img'])}" alt="{esc(hc.get('alt') or art['card_alt'])}" width="{int(hc.get('width') or 800)}" height="{int(hc.get('height') or 450)}" loading="lazy">
               </a>
               <div class="article-body">
                 <p class="caption-4 gold-text mono-num">{esc(art['date_display'])} · {esc(art['read_time'])}</p>
@@ -267,28 +274,46 @@ def home_article_card(art: dict) -> str:
         set_nw_units({"nowrap": saved})
 
 
-def reorder_home_articles(content: str, articles: list[dict]) -> str:
-    """Keep existing home cards as they are, add cards for new articles, order newest first."""
-    marker = content.find("6D: Real Market")
-    start = content.find('<div class="articles-grid">', marker)
-    end_tag = "</article>\n          </div>"
-    end = content.find(end_tag, start)
-    if marker < 0 or start < 0 or end < 0:
-        raise SystemExit("home articles grid not found")
-    end += len("</article>")
-    inner = content[start + len('<div class="articles-grid">'):end]
-    cards = {}
-    for m in re.finditer(r'<article class="article-card">.*?</article>', inner, flags=re.DOTALL):
-        slug = re.search(r'href="articles/([^/"]+)/"', m.group(0)).group(1)
-        cards[slug] = m.group(0)
-    ordered = []
-    for art in articles:  # already newest first
-        ordered.append(cards.get(art["slug"]) or home_article_card(art))
-    body = "\n\n            ".join(ordered)
-    return content[:start] + '<div class="articles-grid">\n            ' + body + content[end:]
+HOME_GROUP_LABELS = {"tianmu": "天母精選", "flagship": "跨區豪宅"}
 
 
-def update_index_html(articles: list[dict] | None = None) -> None:
+def home_listing_card(item: dict) -> str:
+    h = item["home"]
+    return f"""            <article class="listing-card" data-category="{esc(h['group'])}" data-search="{esc(h['search'])}">
+              <a href="listings/{item['slug']}/">
+                <img class="listing-img" src="{esc(item['hero_url'])}" alt="{esc(h['alt'])}" width="1600" height="1200" loading="lazy">
+              </a>
+              <div class="listing-body">
+                <div class="listing-meta-row">
+                  <span class="badge-tag caption-3">{esc(HOME_GROUP_LABELS.get(h['group'], h['group']))}</span>
+                  <span class="caption-1 gold-text mono-num">{esc(item['price_display'])}</span>
+                </div>
+                <div class="section-header-text">
+                  <p class="caption-2 muted-text">{esc(h['district'])}</p>
+                  <h3 class="title-1"><a href="listings/{item['slug']}/">{esc(h['title'])}</a></h3>
+                  <p class="body-6 muted-text">{esc(h['summary'])}</p>
+                </div>
+              </div>
+            </article>"""
+
+
+def _fill_gen(content: str, name: str, inner: str) -> str:
+    pat = re.compile(r"(<!--gen:" + re.escape(name) + r"-->)(.*?)(<!--/gen:" + re.escape(name) + r"-->)", re.DOTALL)
+    if not pat.search(content):
+        raise SystemExit(f"index.html: marker gen:{name} not found")
+    return pat.sub(lambda m: m.group(1) + inner + m.group(3), content, count=1)
+
+
+def _home_value(home: dict, key: str) -> str:
+    cur = home
+    for part in key.split("."):
+        if not isinstance(cur, dict) or part not in cur:
+            raise SystemExit(f"data/home.json: missing {key}")
+        cur = cur[part]
+    return str(cur).strip()
+
+
+def update_index_html(articles: list[dict], listings: list[dict], home: dict) -> None:
     index_path = BASE_DIR / "index.html"
     content = index_path.read_text(encoding="utf-8")
     replacements = [
@@ -302,15 +327,35 @@ def update_index_html(articles: list[dict] | None = None) -> None:
     ]
     for old, new in replacements:
         content = content.replace(old, new)
-    # Keep canonical & JSON-LD URL intact
-    content = content.replace('<link rel="canonical" href="https://lohateve.github.io/">', '<link rel="canonical" href="https://lohateve.github.io/">')
-    # Fix accidentally replaced canonical or articles subpaths? Wait: articles/ replaced https://lohateve.github.io/articles/ cleanly!
-    # Double check articles/<slug>/ links:
-    # Because https://lohateve.github.io/articles/ became articles/,
-    # https://lohateve.github.io/articles/estate-gift-tax-2027/ became articles/estate-gift-tax-2027/!
-    # Wait: check JSON-LD image URLs: story.webp uses /assets/images/..., not /about/. So no collision.
-    if articles:
-        content = reorder_home_articles(content, articles)
+
+    # Home copy edited in data/home.json (between <!--cms:key--> ... <!--/cms--> markers)
+    content = re.sub(
+        r"<!--cms:([\w.]+)-->.*?<!--/cms-->",
+        lambda m: f"<!--cms:{m.group(1)}-->{esc(_home_value(home, m.group(1)))}<!--/cms-->",
+        content,
+        flags=re.DOTALL,
+    )
+    proof = "\n".join(
+        f"""          <div class="proof-pill">
+            <span class="caption-3 mono-num proof-pill-label">{esc(p['label'])}</span>
+            <span class="body-2 proof-pill-value">{esc(p['value'])}</span>
+          </div>"""
+        for p in home.get("proof", [])
+    )
+    content = _fill_gen(content, "proof", "\n" + proof + "\n")
+
+    # Featured listings on home (物件 → 首頁精選)
+    featured = sorted([x for x in listings if x["home"]["featured"]], key=lambda x: (x["home"]["order"], x["order"]))
+    counts = {g: sum(1 for x in featured if x["home"]["group"] == g) for g in HOME_GROUP_LABELS}
+    tabs = [f'              <button class="filter-tab button-sm" type="button" data-filter="all" aria-pressed="true">全部精選（{len(featured)}）</button>']
+    for g, label in HOME_GROUP_LABELS.items():
+        tabs.append(f'              <button class="filter-tab button-sm" type="button" data-filter="{g}" aria-pressed="false">{label}（{counts[g]}）</button>')
+    content = _fill_gen(content, "listing-tabs", "\n" + "\n".join(tabs) + "\n")
+    content = _fill_gen(content, "home-listings", "\n" + "\n\n".join(home_listing_card(x) for x in featured) + "\n")
+    content = _fill_gen(content, "listing-count", str(len(listings)))
+
+    # Article cards on home, newest first
+    content = _fill_gen(content, "home-articles", "\n" + "\n\n".join(home_article_card(a) for a in articles) + "\n")
     index_path.write_text(content, encoding="utf-8")
 
 
@@ -472,7 +517,7 @@ def build_about() -> str:
               核心服務區域為天母與北投，無論是想賣房、想買房或想租房，都能直接找我討論；所屬圓璽不動產同步串聯天母忠誠、天母蘭雅、仁愛敦南、信義 101 與林口 A9 據點，以及商仲、土開與資產管理部門。
             </p>
             <div class="result-actions">
-              <a class="btn btn-secondary button-sm" href="{prefix}for-sale/">瀏覽全部 15 件待售案件</a>
+              <a class="btn btn-secondary button-sm" href="{prefix}for-sale/">瀏覽全部 {ACTIVE_COUNT} 件待售案件</a>
               <a class="btn btn-ghost button-sm" href="{prefix}contact/">查看門市與聯繫資訊</a>
             </div>
           </figcaption>
@@ -536,7 +581,7 @@ def render_listing_card(item: dict, link_prefix: str) -> str:
             item["summary"],
         ]
     )
-    img_url = f"https://lohateve.github.io/assets/images/listings/{slug}/{item['hero_photo']}"
+    img_url = item["hero_url"]
     parking_val = "1" if item["parking"] else "0"
 
     return f"""            <article
@@ -570,7 +615,7 @@ def build_for_sale(listings: list[dict]) -> str:
     prefix = "../"
     head = render_head(
         title="待售物件｜天母的優格 簡琛祐",
-        description="瀏覽天母、士林、北投與台北市精華區共 15 件待售案件，提供區域、總價、房數、車位與建物類型即時篩選。",
+        description=f"瀏覽天母、士林、北投與台北市精華區共 {ACTIVE_COUNT} 件待售案件，提供區域、總價、房數、車位與建物類型即時篩選。",
         canonical="https://lohateve.github.io/for-sale/",
         og_image="https://lohateve.github.io/assets/images/listings/changhong-tianmu/og.jpg",
         prefix=prefix,
@@ -600,7 +645,7 @@ def build_for_sale(listings: list[dict]) -> str:
           <span class="hero-line">嚴選天母與雙北在售住宅</span>
         </h1>
         <p class="body-3 hero-subheadline">
-          全站 15 件待售案件皆附完整權狀坪數拆解與實價登錄查詢基礎。如需未公開上網之口袋名單，歡迎直接聯繫配對。
+          全站 {len(listings)} 件待售案件皆附完整權狀坪數拆解與實價登錄查詢基礎。如需未公開上網之口袋名單，歡迎直接聯繫配對。
         </p>
       </div>
     </section>
@@ -712,8 +757,8 @@ def build_for_sale(listings: list[dict]) -> str:
 def build_listing_detail(item: dict, all_listings: list[dict]) -> str:
     prefix = "../../"
     slug = item["slug"]
-    hero_img_url = f"https://lohateve.github.io/assets/images/listings/{slug}/{item['hero_photo']}"
-    og_img_url = f"https://lohateve.github.io/assets/images/listings/{slug}/og.jpg"
+    hero_img_url = item["hero_url"]
+    og_img_url = item["og_url"]
     canonical = f"https://lohateve.github.io/listings/{slug}/"
 
     jsonld = f"""  <script type="application/ld+json">
@@ -759,7 +804,7 @@ def build_listing_detail(item: dict, all_listings: list[dict]) -> str:
     if item["highlights"]:
         cards = []
         for hl in item["highlights"]:
-            hl_img = f"https://lohateve.github.io/assets/images/listings/{slug}/{hl['photo']}"
+            hl_img = hl["photo_url"]
             cards.append(
                 f"""              <article class="highlight-card">
                 <img class="highlight-thumb" src="{esc(hl_img)}" alt="{esc(hl['alt'])}" width="1600" height="1200" loading="lazy">
@@ -782,11 +827,7 @@ def build_listing_detail(item: dict, all_listings: list[dict]) -> str:
 
     # Photo gallery
     gallery_items = []
-    captions = item["photo_captions"]
-    for i in range(1, item["photo_count"] + 1):
-        fname = f"photo-{i:02d}.jpg"
-        purl = f"https://lohateve.github.io/assets/images/listings/{slug}/{fname}"
-        cap = captions.get(str(i), f"{item['title']} 實景照片 第 {i:02d} 張")
+    for i, (purl, cap) in enumerate(item["photo_list"], 1):
         gallery_items.append(
             f"""              <button class="gallery-btn" type="button" data-lightbox-src="{esc(purl)}" data-lightbox-caption="{esc(cap)}">
                 <img class="gallery-thumb" src="{esc(purl)}" alt="{esc(cap)}" width="1600" height="1200" loading="lazy">
@@ -797,8 +838,8 @@ def build_listing_detail(item: dict, all_listings: list[dict]) -> str:
 
     # Floorplan section
     floorplan_section = ""
-    if item["floorplan"]:
-        plan_url = f"https://lohateve.github.io/assets/images/listings/{slug}/{item['floorplan']}"
+    if item["floorplan_url"]:
+        plan_url = item["floorplan_url"]
         floorplan_section = f"""
             <div class="portfolio-block">
               <h2 class="heading-4">格局配置圖</h2>
@@ -827,8 +868,8 @@ def build_listing_detail(item: dict, all_listings: list[dict]) -> str:
     # Registry section
     reg = item["registry"]
     reg_img_html = ""
-    if reg["image"]:
-        reg_img_url = f"https://lohateve.github.io/assets/images/listings/{slug}/{reg['image']}"
+    if reg["image_url"]:
+        reg_img_url = reg["image_url"]
         reg_img_html = f"""
                 <button class="gallery-btn" type="button" data-lightbox-src="{esc(reg_img_url)}" data-lightbox-caption="{esc(reg['image_alt'])}">
                   <img class="plan-img" src="{esc(reg_img_url)}" alt="{esc(reg['image_alt'])}" loading="lazy">
@@ -1876,14 +1917,34 @@ def verify_site(listings: list[dict], articles: list[dict]) -> int:
     return 0
 
 
+def remove_orphan_pages(folder: str, keep: set[str]) -> list[str]:
+    """Delete generated pages whose entry was deleted or marked 已售 (images are left alone)."""
+    removed = []
+    root = BASE_DIR / folder
+    for d in sorted(p for p in root.iterdir() if p.is_dir()):
+        page = d / "index.html"
+        if d.name not in keep and page.exists():
+            page.unlink()
+            removed.append(f"{folder}/{d.name}/")
+            if not any(d.iterdir()):
+                d.rmdir()
+    return removed
+
+
 def main() -> int:
-    listings = json.loads((DATA_DIR / "listings.json").read_text(encoding="utf-8"))
-    articles = json.loads((DATA_DIR / "articles.json").read_text(encoding="utf-8"))
-    # Newest article first everywhere (list page in every filter tab, home cards, related cards).
-    articles.sort(key=lambda a: a["date_iso"], reverse=True)
+    global ACTIVE_COUNT
+    try:
+        all_listings = load_listings(DATA_DIR)
+        articles = load_articles(BASE_DIR)  # newest first
+        home = load_home(DATA_DIR)
+    except ContentError as exc:
+        print(f"CONTENT ERROR: {exc}")
+        return 1
+    listings = [x for x in all_listings if x["status"] != "已售"]
+    ACTIVE_COUNT = len(listings)
 
     # Update root pages
-    update_index_html(articles)
+    update_index_html(articles, listings, home)
     (BASE_DIR / "404.html").write_text(build_404(), encoding="utf-8")
 
     # Core pages
@@ -1894,17 +1955,22 @@ def main() -> int:
     (BASE_DIR / "articles" / "index.html").write_text(build_articles_index(articles), encoding="utf-8")
     (BASE_DIR / "contact" / "index.html").write_text(build_contact(), encoding="utf-8")
 
-    # 15 Listing detail pages
+    # Listing detail pages (for-sale only)
     for item in listings:
         dest_dir = BASE_DIR / "listings" / item["slug"]
         dest_dir.mkdir(parents=True, exist_ok=True)
         (dest_dir / "index.html").write_text(build_listing_detail(item, listings), encoding="utf-8")
 
-    # 3 Article detail pages
+    # Article detail pages
     for art in articles:
         dest_dir = BASE_DIR / "articles" / art["slug"]
         dest_dir.mkdir(parents=True, exist_ok=True)
         (dest_dir / "index.html").write_text(build_article_detail(art, articles), encoding="utf-8")
+
+    removed = remove_orphan_pages("listings", {x["slug"] for x in listings})
+    removed += remove_orphan_pages("articles", {a["slug"] for a in articles})
+    for r in removed:
+        print(f"Removed page no longer in content: {r}")
 
     # Sitemap
     (BASE_DIR / "sitemap.xml").write_text(build_sitemap(listings, articles), encoding="utf-8")

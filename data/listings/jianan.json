@@ -1,0 +1,164 @@
+{
+  "slug": "jianan",
+  "status": "待售",
+  "order": 6,
+  "title": "松山三民高樓山景典藏宅",
+  "area": "松山",
+  "district_full": "松山區 三民路 43 巷",
+  "price_wan": 6580,
+  "price_display": "6,580 萬",
+  "ping": 67.75,
+  "rooms": 3,
+  "layout": "3房2廳2衛",
+  "parking": true,
+  "building_class": "社區大樓",
+  "summary": "67.75 坪 · 3 房 2 廳 2 衛（可改四房） · 邊間三面採光 · 坡道平面車位",
+  "badges": [
+    "3 房 2 廳 2 衛",
+    "67.75 坪",
+    "邊間",
+    "三面採光",
+    "有車位"
+  ],
+  "statement": "健安新城 A 區 · 邊間三面採光 · 3 房 2 廳 2 衛 · 建坪 67.75 坪（含車位） · 座南朝北 · 捷運南京三民站",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "健安新城 A 區"
+    },
+    {
+      "label": "位置",
+      "value": "松山區三民路 43 巷"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅"
+    },
+    {
+      "label": "樓層",
+      "value": "9 樓／14 樓，邊間"
+    },
+    {
+      "label": "格局",
+      "value": "3 房 2 廳 2 衛 2 陽台，可改四房"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 20 年"
+    },
+    {
+      "label": "建坪",
+      "value": "67.75 坪（含車位）"
+    },
+    {
+      "label": "主建物",
+      "value": "35.35 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 3.40 坪、雨遮 1.23 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "27.77 坪"
+    },
+    {
+      "label": "地坪",
+      "value": "14.59 坪"
+    },
+    {
+      "label": "車位",
+      "value": "B2 坡道平面"
+    },
+    {
+      "label": "座向",
+      "value": "座南朝北"
+    },
+    {
+      "label": "管理費",
+      "value": "2,400 元／月"
+    },
+    {
+      "label": "交通",
+      "value": "捷運南京三民站"
+    },
+    {
+      "label": "生活",
+      "value": "三民公園、健康國小學區"
+    }
+  ],
+  "hero": "/assets/images/listings/jianan/photo-01.jpg",
+  "hero_alt": "松山三民高樓山景典藏宅客廳望向陽明山景實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/jianan/photo-01.jpg",
+      "caption": "客廳看出去，陽明山就在窗外"
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-02.jpg",
+      "caption": "客廳，邊間採光"
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-03.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-04.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-05.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-06.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-07.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-08.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-09.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-10.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-11.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/jianan/photo-12.jpg",
+      "caption": "B2 坡道平面車位"
+    }
+  ],
+  "floorplan": "/assets/images/listings/jianan/plan-01.jpg",
+  "video_url": "https://www.instagram.com/reel/Dfr1ZLDMeil/",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 11 月 22 日",
+    "scope": "同社區最近 15 筆成交",
+    "image": "",
+    "image_alt": ""
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/jianan/og.jpg",
+  "home": {
+    "featured": false,
+    "order": 0,
+    "group": "tianmu",
+    "title": "",
+    "alt": "",
+    "district": "",
+    "summary": "",
+    "search": ""
+  }
+}

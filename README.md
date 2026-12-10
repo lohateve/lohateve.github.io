@@ -14,14 +14,22 @@
 - `404.html`：品牌專屬 404 頁面
 - `sitemap.xml`：完整收錄 23 個正式頁面路徑
 
-## 維護與新增物件或文章方式
+## 維護與新增物件或文章方式（Pages CMS 後台）
 
-所有物件與文章資料均集中管理於結構化 JSON，無須手動修改重複的 HTML 版型：
+內容改在 Pages CMS 後台（https://app.pagescms.org ，設定檔 `.pages.yml`）用中文表單編輯，按儲存後 GitHub Actions（`.github/workflows/build-site.yml`）會自動執行建站、稽核並把產生的 HTML 推回 `main`，GitHub Pages 隨即發佈。
 
-1. 編輯 [data/listings.json](data/listings.json)（新增或修改待售物件）或 [data/articles.json](data/articles.json)（新增市場研究筆記）。
-2. 在專案根目錄執行以下指令，即可一鍵重建全站靜態頁並進行全站自動稽核：
+內容檔位置（建站程式只讀這些檔案）：
+
+- `data/listings/<slug>.json`：每個物件一個檔（狀態選「已售」會自動從清單、首頁與網站地圖移除，物件頁下架）
+- `content/articles/<slug>.md`：每篇文章一個 Markdown 檔（上方欄位 ＋ 正文，正文格式同文案管家文章區）
+- `data/articles-legacy/<slug>.json`：三篇早期文章（舊版段落排版）
+- `data/home.json`：首頁首屏、資歷小卡與兩個區塊標題；`index.html` 裡 `<!--cms:…-->`、`<!--gen:…-->` 標記之間的內容由建站程式產生，請不要直接改
+- 圖片：`assets/images/listings/<slug>/`、`assets/images/articles/<slug>/`
+
+產生的 HTML（`index.html`、`about/`、`for-sale/`、`listings/`、`articles/`、`contact/`、`404.html`、`sitemap.xml`）不要手改，改內容檔即可。本機重建：
 
 ```bash
+pip install pyyaml
 python scripts/build_site.py --verify
 ```
 

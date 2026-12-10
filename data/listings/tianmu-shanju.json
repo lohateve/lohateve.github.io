@@ -1,0 +1,160 @@
+{
+  "slug": "tianmu-shanju",
+  "status": "待售",
+  "order": 10,
+  "title": "天母杉居 3 房含車位",
+  "area": "士林",
+  "district_full": "士林區 中山北路七段 114 巷",
+  "price_wan": 4580,
+  "price_display": "4,580 萬",
+  "ping": 52.96,
+  "rooms": 3,
+  "layout": "3房2廳2衛",
+  "parking": true,
+  "building_class": "華廈",
+  "summary": "52.96 坪 · 屋齡約 9 年 · 坡道平面車位 · 邊間三面採光",
+  "badges": [
+    "3 房 2 廳 2 衛",
+    "52.96 坪",
+    "邊間",
+    "三面採光",
+    "有車位"
+  ],
+  "statement": "天母杉居 · 邊間三面採光 · 3 房 2 廳 2 衛 · 建坪 52.96 坪（含車位） · 有車位 · 公車東和公園站",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "天母杉居"
+    },
+    {
+      "label": "位置",
+      "value": "士林區中山北路七段 114 巷"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅（華廈）"
+    },
+    {
+      "label": "樓層",
+      "value": "3 樓／5 樓，邊間，一層 3 戶"
+    },
+    {
+      "label": "格局",
+      "value": "3 房 2 廳 2 衛 2 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 9.0 年"
+    },
+    {
+      "label": "建坪",
+      "value": "52.96 坪（含車位）"
+    },
+    {
+      "label": "主建物",
+      "value": "23.66 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 2.80 坪、雨遮 2.55 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "23.96 坪（含車位 9.83 坪）"
+    },
+    {
+      "label": "地坪",
+      "value": "20.88 坪"
+    },
+    {
+      "label": "車位",
+      "value": "地下一樓坡道平面，含在總價，車位 300 萬，車位管理費 300 元／月"
+    },
+    {
+      "label": "管理費",
+      "value": "4,613 元／月，含車位管理費 300 元"
+    },
+    {
+      "label": "增建",
+      "value": "陽台外推，不在權狀坪數內"
+    },
+    {
+      "label": "交通",
+      "value": "公車東和公園站"
+    },
+    {
+      "label": "生活",
+      "value": "三玉國小、天母國中、東和公園、新光三越"
+    }
+  ],
+  "hero": "/assets/images/listings/tianmu-shanju/photo-01.jpg",
+  "hero_alt": "天母杉居 3 房含車位客廳與窗景實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-01.jpg",
+      "caption": "客廳與窗景"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-02.jpg",
+      "caption": "書房工作桌與陽台"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-03.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-04.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-05.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-06.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-07.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-08.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-09.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-10.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/tianmu-shanju/photo-11.jpg",
+      "caption": "廚房與中島"
+    }
+  ],
+  "floorplan": "/assets/images/listings/tianmu-shanju/plan-01.jpg",
+  "video_url": "",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 12 月 4 日",
+    "scope": "天母杉居 106 年 11 月至 111 年 3 月 成交 15 筆",
+    "image": "",
+    "image_alt": ""
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/tianmu-shanju/og.jpg",
+  "home": {
+    "featured": true,
+    "order": 4,
+    "group": "tianmu",
+    "title": "天母杉居三房含車位",
+    "alt": "天母杉居三房含車位客廳與窗景實景",
+    "district": "士林區 中山北路七段 114 巷",
+    "summary": "52.96 坪 · 屋齡約 9 年 · 坡道平面車位 · 邊間三面採光",
+    "search": "士林區 中山北路七段114巷 天母杉居 三房含車位 52.96坪 東和公園"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "tianmu-guoxiao",
+  "status": "待售",
+  "order": 9,
+  "title": "天母國小美妝 3 房",
+  "area": "士林",
+  "district_full": "士林區 天母北路",
+  "price_wan": 2488,
+  "price_display": "2,488 萬",
+  "ping": 31.09,
+  "rooms": 3,
+  "layout": "3房2廳2衛",
+  "parking": false,
+  "building_class": "公寓",
+  "summary": "31.09 坪 · 3 房 2 廳 2 衛 · 邊間兩面採光 · 天母國小學區",
+  "badges": [
+    "3 房 2 廳 2 衛",
+    "31.09 坪",
+    "邊間",
+    "兩面採光",
+    "無車位"
+  ],
+  "statement": "天母國小美寓 · 邊間兩面採光 · 3 房 2 廳 2 衛 · 建坪 31.09 坪 · 座北朝南 · 無車位",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "天母國小美寓"
+    },
+    {
+      "label": "位置",
+      "value": "士林區天母北路"
+    },
+    {
+      "label": "類型",
+      "value": "公寓"
+    },
+    {
+      "label": "樓層",
+      "value": "4 樓／5 樓，邊間，一層 2 戶"
+    },
+    {
+      "label": "格局",
+      "value": "3 房 2 廳 2 衛 2 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 47.5 年"
+    },
+    {
+      "label": "建坪",
+      "value": "31.09 坪"
+    },
+    {
+      "label": "主建物",
+      "value": "28.06 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 3.03 坪"
+    },
+    {
+      "label": "地坪",
+      "value": "10.18 坪"
+    },
+    {
+      "label": "車位",
+      "value": "無"
+    },
+    {
+      "label": "座向",
+      "value": "座北朝南"
+    },
+    {
+      "label": "管理費",
+      "value": "1,850 元／半年"
+    },
+    {
+      "label": "增建",
+      "value": "陽台加窗，不在權狀坪數內"
+    },
+    {
+      "label": "生活",
+      "value": "天母國小、天母國中、天福市場、天美綠地"
+    }
+  ],
+  "hero": "/assets/images/listings/tianmu-guoxiao/photo-01.jpg",
+  "hero_alt": "天母國小美妝 3 房客廳沙發區與電視牆實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-01.jpg",
+      "caption": "客廳沙發區與電視牆"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-02.jpg",
+      "caption": "客廳另一側"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-03.jpg",
+      "caption": "臥室書桌與書櫃"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-04.jpg",
+      "caption": "臥室與化妝台"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-05.jpg",
+      "caption": "臥室與衣櫃"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-06.jpg",
+      "caption": "臥室"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-07.jpg",
+      "caption": "洗衣區與收納"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-08.jpg",
+      "caption": "廚房"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-09.jpg",
+      "caption": "廚房另一側"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-10.jpg",
+      "caption": "衛浴"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-11.jpg",
+      "caption": "衛浴另一間"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-12.jpg",
+      "caption": "陽台"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-13.jpg",
+      "caption": "工作陽台"
+    },
+    {
+      "image": "/assets/images/listings/tianmu-guoxiao/photo-14.jpg",
+      "caption": "多功能房間與洗衣晾衣"
+    }
+  ],
+  "floorplan": "/assets/images/listings/tianmu-guoxiao/plan-01.jpg",
+  "video_url": "",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 11 月 27 日",
+    "scope": "天母北路公寓成交 7 筆",
+    "image": "",
+    "image_alt": ""
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/tianmu-guoxiao/og.jpg",
+  "home": {
+    "featured": false,
+    "order": 0,
+    "group": "tianmu",
+    "title": "",
+    "alt": "",
+    "district": "",
+    "summary": "",
+    "search": ""
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "zhongjing",
+  "status": "待售",
+  "order": 15,
+  "title": "忠誠靜巷電梯三房含車位",
+  "area": "士林",
+  "district_full": "士林區 忠誠路一段 173 巷",
+  "price_wan": 4880,
+  "price_display": "4,880 萬",
+  "ping": 50.9,
+  "rooms": 3,
+  "layout": "3房2廳2衛",
+  "parking": true,
+  "building_class": "華廈",
+  "summary": "50.90 坪 · 3 房 2 廳 2 衛 · 一層 1 戶邊間 · 有車位",
+  "badges": [
+    "3 房 2 廳 2 衛",
+    "50.90 坪",
+    "邊間",
+    "有車位"
+  ],
+  "statement": "邊間 · 一層 1 戶 · 3 房 2 廳 2 衛 · 建坪 50.90 坪（含車位） · 座東朝西 · 有車位 · 捷運芝山站",
+  "specs": [
+    {
+      "label": "位置",
+      "value": "士林區忠誠路一段 173 巷"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅（華廈）"
+    },
+    {
+      "label": "樓層",
+      "value": "5 樓／6 樓，邊間，一層 1 戶"
+    },
+    {
+      "label": "格局",
+      "value": "3 房 2 廳 2 衛 1 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 26.8 年"
+    },
+    {
+      "label": "建坪",
+      "value": "50.9 坪（含車位）"
+    },
+    {
+      "label": "主建物",
+      "value": "29.74 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 2.86 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "18.30 坪（含車位 7.83 坪）"
+    },
+    {
+      "label": "地坪",
+      "value": "12.98 坪"
+    },
+    {
+      "label": "車位",
+      "value": "地下一樓升降平面"
+    },
+    {
+      "label": "座向",
+      "value": "座東朝西"
+    },
+    {
+      "label": "管理費",
+      "value": "1,000 元／月"
+    },
+    {
+      "label": "增建",
+      "value": "前陽台外推、後陽台鐵鋁窗增建，不在權狀坪數內"
+    },
+    {
+      "label": "交通",
+      "value": "捷運芝山站"
+    },
+    {
+      "label": "生活",
+      "value": "聖山公園、天母運動公園、全聯、士東市場、高島屋、芝山國小、雨農國小、蘭雅國中"
+    }
+  ],
+  "hero": "/assets/images/listings/zhongjing/photo-01.jpg",
+  "hero_alt": "忠誠靜巷電梯三房含車位客廳望向餐廳與廚房實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/zhongjing/photo-01.jpg",
+      "caption": "客廳望向餐廳與廚房"
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-02.jpg",
+      "caption": "客廳沙發區"
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-03.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-04.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-05.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-06.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-07.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-08.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-09.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-10.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-11.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-12.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-13.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-14.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-15.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-16.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-17.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongjing/photo-18.jpg",
+      "caption": "地下一樓停車空間"
+    }
+  ],
+  "floorplan": "/assets/images/listings/zhongjing/plan-01.jpg",
+  "video_url": "https://www.instagram.com/reel/DfZnkJlMvAd/",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 11 月 22 日",
+    "scope": "同巷華廈／大樓最近 15 筆成交",
+    "image": "",
+    "image_alt": ""
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/zhongjing/og.jpg",
+  "home": {
+    "featured": true,
+    "order": 3,
+    "group": "tianmu",
+    "title": "",
+    "alt": "忠誠靜巷電梯三房含車位室內空間實景",
+    "district": "士林區 忠誠路一段 173 巷",
+    "summary": "3 房 2 廳 2 衛 · 有車位 · 天母靜巷電梯華廈",
+    "search": "士林區 忠誠路一段173巷 忠誠靜巷電梯三房 車位"
+  }
+}

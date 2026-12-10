@@ -1,0 +1,242 @@
+{
+  "slug": "zhishan-villa",
+  "status": "待售",
+  "order": 13,
+  "title": "川普至善 Villa",
+  "area": "士林",
+  "district_full": "士林區 至善路二段",
+  "price_wan": 2780,
+  "price_display": "2,780 萬",
+  "ping": 34.83,
+  "rooms": 1,
+  "layout": "1房1廳1衛",
+  "parking": true,
+  "building_class": "社區大樓",
+  "summary": "34.83 坪 · 1 房 1 廳 1 衛 · 坡道平面車位 · 環狀線 Y28 站正對面",
+  "badges": [
+    "1 房 1 廳 1 衛",
+    "34.83 坪",
+    "有車位"
+  ],
+  "statement": "川普至善 Villa · 1 房 1 廳 1 衛 · 建坪 34.83 坪（含車位） · 興建中捷運環狀線 Y28 站正對面 · 門前道路約 40 米",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "川普至善 Villa"
+    },
+    {
+      "label": "位置",
+      "value": "士林區至善路二段"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅"
+    },
+    {
+      "label": "樓層",
+      "value": "4 樓／5 樓"
+    },
+    {
+      "label": "格局",
+      "value": "1 房 1 廳 1 衛 1 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "2015 年完工"
+    },
+    {
+      "label": "建坪",
+      "value": "34.83 坪（含車位）"
+    },
+    {
+      "label": "主建物",
+      "value": "13.65 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 1.36 坪、雨遮 0.52 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "19.31 坪（含車位 10.75 坪）"
+    },
+    {
+      "label": "地坪",
+      "value": "10.33 坪"
+    },
+    {
+      "label": "車位",
+      "value": "坡道平面 B1，含在總價"
+    },
+    {
+      "label": "交通",
+      "value": "興建中捷運環狀線 Y28 站正對面、門前道路約 40 米"
+    },
+    {
+      "label": "生活",
+      "value": "至善國中、福林國小、至善公園、故宮"
+    }
+  ],
+  "hero": "/assets/images/listings/zhishan-villa/photo-03.jpg",
+  "hero_alt": "川普至善 Villa 客廳望向陽台與山景實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-01.jpg",
+      "caption": "川普至善 Villa 社區外觀"
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-02.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-03.jpg",
+      "caption": "客廳望向陽台與山景"
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-04.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-05.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-06.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-07.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-08.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-09.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-10.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-11.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-12.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-13.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-14.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-15.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-16.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-17.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-18.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-19.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-20.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-21.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-22.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-23.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-24.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-25.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-26.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-27.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-28.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-29.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-30.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-31.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-32.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-33.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhishan-villa/photo-34.jpg",
+      "caption": "屋頂休憩區"
+    }
+  ],
+  "floorplan": "/assets/images/listings/zhishan-villa/plan-01.jpg",
+  "video_url": "https://www.instagram.com/reel/DgCmgfsspj4/",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 11 月 22 日",
+    "scope": "同社區最近 15 筆成交",
+    "image": "",
+    "image_alt": ""
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/zhishan-villa/og.jpg",
+  "home": {
+    "featured": false,
+    "order": 0,
+    "group": "tianmu",
+    "title": "",
+    "alt": "",
+    "district": "",
+    "summary": "",
+    "search": ""
+  }
+}

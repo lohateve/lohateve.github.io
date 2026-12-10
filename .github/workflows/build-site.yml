@@ -1,0 +1,80 @@
+name: 重建網站
+
+# Pages CMS 存檔（或任何人改了內容檔 / 建站程式）後，自動重建 HTML 並推回 main，
+# GitHub Pages（main 分支根目錄）再把新版發佈出去。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "content/**"
+      - "assets/images/**"
+      - "assets/css/**"
+      - "scripts/**"
+      - "index.html"
+      - ".pages.yml"
+      - ".github/workflows/build-site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build dependency
+        run: python -m pip install --disable-pip-version-check "pyyaml==6.0.2"
+
+      - name: Build, verify, commit and push generated pages
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pushed=no
+          for attempt in 1 2 3 4 5; do
+            # Always build on top of the newest main (editors may push at the same time).
+            git fetch --quiet origin main
+            git reset --quiet --hard origin/main
+            python scripts/build_site.py --verify
+            git add -A -- index.html 404.html sitemap.xml about for-sale contact articles listings
+            if git diff --cached --quiet; then
+              echo "Generated pages already up to date."
+              pushed=nothing
+              break
+            fi
+            git commit --quiet -m "網站自動重建（Pages CMS 內容更新）[skip ci]"
+            if git push --quiet origin HEAD:main; then
+              pushed=yes
+              break
+            fi
+            echo "Push rejected (main moved), retrying ($attempt)..."
+            sleep $((attempt * 5))
+          done
+          if [ "$pushed" = "no" ]; then
+            echo "Could not push generated pages after 5 attempts." >&2
+            exit 1
+          fi
+          echo "PUSHED=$pushed" >> "$GITHUB_ENV"
+
+      - name: Ask GitHub Pages to publish
+        if: env.PUSHED == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent \
+            || echo "Pages build request failed; the push itself normally starts a Pages build."

@@ -1,0 +1,223 @@
+{
+  "slug": "meiti",
+  "status": "待售",
+  "order": 8,
+  "title": "美堤大庭院三房一樓坡平車",
+  "area": "中山",
+  "district_full": "中山區 敬業三路 162 巷",
+  "price_wan": 3980,
+  "price_display": "3,980 萬",
+  "ping": 47.1,
+  "rooms": 3,
+  "layout": "3房2廳3衛",
+  "parking": true,
+  "building_class": "社區大樓",
+  "summary": "47.10 坪 · 3 房 2 廳 3 衛 · 帶法定空地一樓大庭院 · 有車位",
+  "badges": [
+    "3 房 2 廳 3 衛",
+    "47.10 坪",
+    "邊間",
+    "兩面採光",
+    "有車位"
+  ],
+  "statement": "美堤花園 · 一樓邊間兩面採光 · 3 房 2 廳 3 衛 · 建坪 47.10 坪 · 座北朝南 · 捷運劍南路站",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "美堤花園"
+    },
+    {
+      "label": "位置",
+      "value": "中山區敬業三路 162 巷"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅"
+    },
+    {
+      "label": "樓層",
+      "value": "1 樓／12 樓，邊間，一層 4 戶"
+    },
+    {
+      "label": "格局",
+      "value": "3 房 2 廳 3 衛 1 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 26.4 年"
+    },
+    {
+      "label": "建坪",
+      "value": "47.10 坪"
+    },
+    {
+      "label": "主建物",
+      "value": "23.56 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 2.45 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "21.09 坪"
+    },
+    {
+      "label": "地坪",
+      "value": "14.24 坪"
+    },
+    {
+      "label": "車位",
+      "value": "有車位"
+    },
+    {
+      "label": "座向",
+      "value": "座北朝南"
+    },
+    {
+      "label": "管理費",
+      "value": "1,000 元／月"
+    },
+    {
+      "label": "增建",
+      "value": "陽台外移、空地加蓋、雨棚加蓋"
+    },
+    {
+      "label": "交通",
+      "value": "捷運劍南路站"
+    },
+    {
+      "label": "生活",
+      "value": "濱江國小、濱江實驗國中、美麗華、大直美堤花園"
+    }
+  ],
+  "hero": "/assets/images/listings/meiti/photo-01.jpg",
+  "hero_alt": "美堤大庭院三房雨棚庭院木桌與座椅實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/meiti/photo-01.jpg",
+      "caption": "雨棚庭院木桌與座椅"
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-02.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-03.jpg",
+      "caption": "庭院花房"
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-04.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-05.jpg",
+      "caption": "客廳與鄰接花房"
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-06.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-07.jpg",
+      "caption": "客廳與木作櫃牆"
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-08.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-09.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-10.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-11.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-12.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-13.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-14.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-15.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-16.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-17.jpg",
+      "caption": "大直美堤花園社區入口"
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-18.jpg",
+      "caption": "社區中庭棕櫚大道"
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-19.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-20.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/meiti/photo-21.jpg",
+      "caption": ""
+    }
+  ],
+  "floorplan": "/assets/images/listings/meiti/plan-01.jpg",
+  "video_url": "",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 12 月 1 日",
+    "scope": "同社區 大直美堤花園",
+    "image": "",
+    "image_alt": ""
+  },
+  "highlights": [
+    {
+      "title": "一樓大庭院",
+      "desc": "帶法定空地庭院，雨棚加蓋與空地加蓋不在權狀坪數內。",
+      "photo": "/assets/images/listings/meiti/photo-03.jpg",
+      "alt": "庭院花房實景"
+    },
+    {
+      "title": "3 房 2 廳 3 衛",
+      "desc": "兩面採光，座北朝南，廁所有窗，中等裝潢，天然瓦斯。",
+      "photo": "/assets/images/listings/meiti/photo-07.jpg",
+      "alt": "客廳與木作櫃牆實景"
+    },
+    {
+      "title": "美堤花園社區",
+      "desc": "2,253 戶大型社區，管理員與警衛把關，台北市府國民住宅處、德寶營造。",
+      "photo": "/assets/images/listings/meiti/photo-17.jpg",
+      "alt": "大直美堤花園社區入口實景"
+    }
+  ],
+  "ai_note": "本案首圖（雨棚庭院實景）經 AI 修飾清空雜物，實際屋況以房屋現場為準。",
+  "og_image": "/assets/images/listings/meiti/og.jpg",
+  "home": {
+    "featured": false,
+    "order": 0,
+    "group": "tianmu",
+    "title": "",
+    "alt": "",
+    "district": "",
+    "summary": "",
+    "search": ""
+  }
+}

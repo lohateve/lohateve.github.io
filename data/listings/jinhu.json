@@ -1,0 +1,148 @@
+{
+  "slug": "jinhu",
+  "status": "待售",
+  "order": 7,
+  "title": "內湖站 AIT 旁三房公寓",
+  "area": "內湖",
+  "district_full": "內湖區 金湖路",
+  "price_wan": 1750,
+  "price_display": "1,750 萬",
+  "ping": 31.0,
+  "rooms": 3,
+  "layout": "3房2廳2衛",
+  "parking": false,
+  "building_class": "公寓",
+  "summary": "31.00 坪 · 3 房 2 廳 2 衛 · 邊間三面採光 · 捷運內湖站",
+  "badges": [
+    "3 房 2 廳 2 衛",
+    "31.00 坪",
+    "邊間",
+    "三面採光",
+    "無車位"
+  ],
+  "statement": "邊間 · 三面採光 · 3 房 2 廳 2 衛 · 建坪 31.00 坪 · 座西南朝東北 · 捷運內湖站",
+  "specs": [
+    {
+      "label": "位置",
+      "value": "內湖區金湖路"
+    },
+    {
+      "label": "類型",
+      "value": "公寓"
+    },
+    {
+      "label": "樓層",
+      "value": "5 樓／5 樓，邊間，一層 2 戶"
+    },
+    {
+      "label": "格局",
+      "value": "3 房 2 廳 2 衛 2 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 46.9 年"
+    },
+    {
+      "label": "建坪",
+      "value": "31.00 坪"
+    },
+    {
+      "label": "主建物",
+      "value": "24.95 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 6.05 坪"
+    },
+    {
+      "label": "地坪",
+      "value": "8.68 坪"
+    },
+    {
+      "label": "車位",
+      "value": "無"
+    },
+    {
+      "label": "座向",
+      "value": "座西南朝東北"
+    },
+    {
+      "label": "管理費",
+      "value": "無"
+    },
+    {
+      "label": "增建",
+      "value": "陽台外移、空地加蓋，不在權狀坪數內"
+    },
+    {
+      "label": "交通",
+      "value": "捷運內湖站"
+    },
+    {
+      "label": "生活",
+      "value": "美國在台協會、湖光市場、清白公園、大湖國小、內湖國中"
+    }
+  ],
+  "hero": "/assets/images/listings/jinhu/photo-01.jpg",
+  "hero_alt": "內湖站 AIT 旁三房公寓客廳與磁磚地板實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/jinhu/photo-01.jpg",
+      "caption": "客廳與磁磚地板"
+    },
+    {
+      "image": "/assets/images/listings/jinhu/photo-02.jpg",
+      "caption": "客廳另一側"
+    },
+    {
+      "image": "/assets/images/listings/jinhu/photo-03.jpg",
+      "caption": "房間與窗戶"
+    },
+    {
+      "image": "/assets/images/listings/jinhu/photo-04.jpg",
+      "caption": "房間與衣櫃"
+    },
+    {
+      "image": "/assets/images/listings/jinhu/photo-05.jpg",
+      "caption": "臥室與綠櫃"
+    },
+    {
+      "image": "/assets/images/listings/jinhu/photo-06.jpg",
+      "caption": "頂樓空地加蓋"
+    },
+    {
+      "image": "/assets/images/listings/jinhu/photo-07.jpg",
+      "caption": "頂樓空地另一側"
+    },
+    {
+      "image": "/assets/images/listings/jinhu/photo-08.jpg",
+      "caption": "從樓上望向金湖路"
+    },
+    {
+      "image": "/assets/images/listings/jinhu/photo-09.jpg",
+      "caption": "金湖路街景"
+    }
+  ],
+  "floorplan": "/assets/images/listings/jinhu/plan-01.jpg",
+  "video_url": "",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 11 月 27 日",
+    "scope": "金湖路公寓成交 8 筆",
+    "image": "/assets/images/listings/jinhu/actual-price-01.jpg",
+    "image_alt": "金湖路公寓 實價登錄列表 8 筆"
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/jinhu/og.jpg",
+  "home": {
+    "featured": false,
+    "order": 0,
+    "group": "tianmu",
+    "title": "",
+    "alt": "",
+    "district": "",
+    "summary": "",
+    "search": ""
+  }
+}

@@ -1,0 +1,556 @@
+# Pages CMS 設定檔（https://pagescms.org/docs/）
+# 這裡只決定後台表單長什麼樣子；網站由 .github/workflows/build-site.yml 自動重建。
+
+settings:
+  content:
+    merge: true   # 存檔時保留表單沒列出的欄位，避免誤刪資料
+  commit:
+    templates:
+      create: "後台新增 {path}（Pages CMS）"
+      update: "後台更新 {path}（Pages CMS）"
+      delete: "後台刪除 {path}（Pages CMS）"
+      rename: "後台改名 {oldPath} → {newPath}（Pages CMS）"
+
+media:
+  - name: images
+    label: 圖片庫
+    input: assets/images
+    output: /assets/images
+    categories: [image]
+    rename: safe
+    maxsize: 8MB
+
+components:
+  no_house_number:
+    type: string
+    pattern:
+      regex: '^[^號]*$'
+      message: 只寫到路段或巷，不寫門牌號碼
+
+content:
+  # ------------------------------------------------------------------ 物件
+  - name: listings
+    label: 物件
+    icon: Home01
+    type: collection
+    path: data/listings
+    filename: "{slug}.json"
+    view:
+      primary: title
+      fields: [title, area, price_display, status, order]
+      sort: [order, price_wan, title]
+      search: [title, district_full, summary]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: slug
+        label: 網址代碼
+        type: string
+        required: true
+        description: "英文小寫和 -，例如 `tianmu-shanju`，物件網址會是 /listings/tianmu-shanju/。建立後不要再改。"
+        pattern:
+          regex: '^[a-z0-9]+(-[a-z0-9]+)*$'
+          message: 只能用小寫英文、數字和 -
+      - name: status
+        label: 狀態
+        type: select
+        required: true
+        default: 待售
+        description: 選「已售」後，物件會從待售清單、首頁精選和網站地圖拿掉，物件頁也會下架。
+        options:
+          values: [待售, 已售]
+      - name: order
+        label: 排序
+        type: number
+        description: 數字越小越前面（待售清單的預設排序）
+      - name: title
+        label: 案名
+        type: string
+        required: true
+      - name: area
+        label: 行政區
+        type: select
+        required: true
+        description: 士林含天母，北投含北士科
+        options:
+          values: [士林, 北投, 信義, 松山, 中山, 內湖]
+      - name: district_full
+        label: 地址
+        component: no_house_number
+        required: true
+        description: 只寫到路段或巷 不寫門牌，例如「士林區 中山北路七段 114 巷」
+      - name: price_wan
+        label: 開價（萬）
+        type: number
+        required: true
+        description: 只填數字，例如 4580
+      - name: price_display
+        label: 開價顯示文字
+        type: string
+        description: 留空會自動顯示成「4,580 萬」
+      - name: ping
+        label: 建坪（坪）
+        type: number
+        description: 權狀總坪數，只填數字
+      - name: rooms
+        label: 房數
+        type: number
+        description: 用在待售清單的房數篩選
+      - name: layout
+        label: 格局
+        type: string
+        required: true
+        description: 例如「3房2廳2衛」
+      - name: parking
+        label: 有車位
+        type: boolean
+      - name: building_class
+        label: 建物類型
+        type: select
+        required: true
+        options:
+          values: [社區大樓, 華廈, 公寓]
+      - name: summary
+        label: 一句話摘要
+        type: text
+        required: true
+        description: 卡片和分享描述用，例如「52.96 坪 · 屋齡約 9 年 · 坡道平面車位 · 邊間三面採光」
+      - name: badges
+        label: 訴求重點
+        type: string
+        list: true
+        description: 物件頁標題下方的小標籤，一格一個，例如「邊間」「三面採光」
+      - name: statement
+        label: 封面照片下方說明
+        type: text
+      - name: specs
+        label: 物件規格表
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}：{value}"
+        description: 一列一個項目，常用的有 社區、位置、類型、樓層、格局、屋齡、建坪、主建物、附屬建物（陽台）、共有部分、地坪、車位、座向、管理費、增建、交通、生活。位置一樣只寫到路段或巷。
+        fields:
+          - name: label
+            label: 項目
+            type: string
+            required: true
+          - name: value
+            label: 內容
+            type: string
+            required: true
+      - name: hero
+        label: 封面照片
+        type: image
+        required: true
+        description: 建議 4:3 橫式（例如 1600×1200）
+        options:
+          path: assets/images/listings
+      - name: hero_alt
+        label: 封面照片說明
+        type: string
+        required: true
+      - name: photos
+        label: 照片
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "第 {index} 張 {caption}"
+        description: 依序排列，可上傳新照片。說明留空會自動寫「案名 實景照片 第 N 張」。不要上傳謄本、權狀或任何有屋主個資的圖片。
+        fields:
+          - name: image
+            label: 照片
+            type: image
+            required: true
+            options:
+              path: assets/images/listings
+          - name: caption
+            label: 說明
+            type: string
+      - name: floorplan
+        label: 格局圖
+        type: image
+        options:
+          path: assets/images/listings
+      - name: video_url
+        label: Reel 網址
+        type: string
+        description: Instagram Reel 網址，例如 https://www.instagram.com/reel/XXXX/ ，留空就不顯示影片
+        pattern:
+          regex: '^(https://www\.instagram\.com/(reel|p)/[A-Za-z0-9_-]+/?)?$'
+          message: 請貼 https://www.instagram.com/reel/ 開頭的網址
+      - name: registry
+        label: 實價登錄
+        type: object
+        fields:
+          - name: source
+            label: 查詢來源
+            type: string
+          - name: date
+            label: 查詢日期
+            type: string
+            description: 例如「2026 年 11 月 26 日」
+          - name: scope
+            label: 查詢範圍
+            type: string
+            description: 例如「長虹天母成交 2 筆」
+          - name: image
+            label: 實價截圖
+            type: image
+            description: 只放實價登錄網站的公開查詢截圖，不放謄本
+            options:
+              path: assets/images/listings
+          - name: image_alt
+            label: 截圖說明
+            type: string
+      - name: highlights
+        label: 屋況與空間重點
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: 標題
+            type: string
+            required: true
+          - name: desc
+            label: 說明
+            type: text
+          - name: photo
+            label: 照片
+            type: image
+            required: true
+            options:
+              path: assets/images/listings
+          - name: alt
+            label: 照片說明
+            type: string
+      - name: ai_note
+        label: AI 修圖註記
+        type: string
+        description: 照片有用 AI 修飾時填，會顯示在物件頁
+      - name: og_image
+        label: 分享預覽圖（OG）
+        type: image
+        description: 建議 1200×630。留空會用封面照片。
+        options:
+          path: assets/images/listings
+      - name: home
+        label: 首頁精選
+        type: object
+        fields:
+          - name: featured
+            label: 放在首頁精選
+            type: boolean
+          - name: order
+            label: 首頁排序
+            type: number
+          - name: group
+            label: 首頁分類
+            type: select
+            options:
+              values:
+                - { value: tianmu, label: 天母精選 }
+                - { value: flagship, label: 跨區豪宅 }
+          - name: title
+            label: 首頁顯示案名
+            type: string
+            description: 留空用案名
+          - name: district
+            label: 首頁顯示地址
+            component: no_house_number
+            description: 留空用地址；只寫到路段或巷
+          - name: summary
+            label: 首頁摘要
+            type: string
+            description: 留空用一句話摘要
+          - name: alt
+            label: 首頁照片說明
+            type: string
+            description: 留空用封面照片說明
+          - name: search
+            label: 首頁搜尋關鍵字
+            type: string
+            description: 用空格分開，例如「士林區 中山北路七段114巷 天母杉居」
+
+  # ------------------------------------------------------------------ 文章
+  - name: articles
+    label: 文章
+    icon: News01
+    type: collection
+    path: content/articles
+    filename: "{slug}.md"
+    view:
+      primary: title
+      fields: [title, date, category]
+      sort: [date, title]
+      search: [title, description]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: slug
+        label: 網址代碼
+        type: string
+        required: true
+        description: "英文小寫和 -，例如 `rent-subsidy-2027`，文章網址會是 /articles/rent-subsidy-2027/。建立後不要再改。"
+        pattern:
+          regex: '^[a-z0-9]+(-[a-z0-9]+)*$'
+          message: 只能用小寫英文、數字和 -
+      - name: title
+        label: 標題
+        type: string
+        required: true
+      - name: description
+        label: 說明（meta description）
+        type: text
+        required: true
+        description: 搜尋結果和分享時顯示的說明
+      - name: summary
+        label: 卡片摘要
+        type: text
+        description: 文章列表卡片上的摘要，留空用說明
+      - name: date
+        label: 日期
+        type: date
+        required: true
+        description: 列表依日期由新到舊排列
+        options:
+          format: yyyy-MM-dd
+      - name: category
+        label: 分類
+        type: select
+        required: true
+        options:
+          values:
+            - { value: policy, label: 政策與補貼 }
+            - { value: tax, label: 稅務傳承 }
+            - { value: market, label: 區域與移轉數據 }
+      - name: cover
+        label: 封面圖（標題下方大圖）
+        type: image
+        description: 建議 1376×768
+        options:
+          path: assets/images/articles
+      - name: cover_alt
+        label: 封面圖說明
+        type: string
+      - name: cover_width
+        label: 封面圖寬（像素）
+        type: number
+      - name: cover_height
+        label: 封面圖高（像素）
+        type: number
+      - name: card_image
+        label: 卡片圖
+        type: image
+        required: true
+        description: 文章列表和首頁的縮圖，800×450
+        options:
+          path: assets/images/articles
+      - name: card_alt
+        label: 卡片圖說明
+        type: string
+      - name: og_image
+        label: OG 圖
+        type: image
+        required: true
+        description: 分享到 LINE、Facebook 的預覽圖，1200×630 JPG
+        options:
+          path: assets/images/articles
+      - name: read_time
+        label: 閱讀時間
+        type: string
+        description: 例如「約 5 分鐘閱讀」，留空自動計算
+      - name: body
+        label: 正文
+        type: rich-text
+        required: true
+        description: "格式和文案管家的文章區一樣：一段一行；小標用「大標題 2」（##）；表格直接插入；最後用「標題 3」（###）寫「資料來源」，下面是 1. 2. 3. 編號清單（每筆結尾放網址），最後一行寫「資料查核日期：…」。"
+        options:
+          path: assets/images/articles
+      - name: nowrap
+        label: 不斷行詞（進階）
+        type: string
+        list: true
+        description: 數字加單位等不能在中間換行的詞，例如「2,000 到 8,000 元」。留空會自動找數字加單位。
+      - name: title_wbr
+        type: string
+        list: true
+        hidden: true
+      - name: wrap_first_tables
+        type: number
+        list: true
+        hidden: true
+
+  # ------------------------------------------------------------------ 早期文章
+  - name: articles-legacy
+    label: 早期文章（舊版排版）
+    icon: Archive
+    type: collection
+    path: data/articles-legacy
+    filename: "{slug}.json"
+    operations:
+      create: false
+      rename: false
+    view:
+      primary: title
+      fields: [title, date_iso]
+    fields:
+      - name: slug
+        label: 網址代碼
+        type: string
+        readonly: true
+      - name: title
+        label: 標題
+        type: string
+        required: true
+      - name: meta_description
+        label: 說明（meta description）
+        type: text
+        required: true
+      - name: summary
+        label: 卡片摘要
+        type: text
+      - name: date_iso
+        label: 日期
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: category
+        label: 分類
+        type: select
+        required: true
+        options:
+          values:
+            - { value: policy, label: 政策與補貼 }
+            - { value: tax, label: 稅務傳承 }
+            - { value: market, label: 區域與移轉數據 }
+      - name: read_time
+        label: 閱讀時間
+        type: string
+      - name: card_img
+        label: 卡片圖
+        type: image
+        required: true
+        options:
+          path: assets/images/articles
+      - name: card_alt
+        label: 卡片圖說明
+        type: string
+      - name: og_img
+        label: OG 圖
+        type: image
+        required: true
+        options:
+          path: assets/images/articles
+      - name: callout
+        label: 重點摘要
+        type: text
+        list: true
+      - name: kpis
+        label: 重點數字
+        type: object
+        list: true
+        fields:
+          - { name: label, label: 項目, type: string }
+          - { name: value, label: 數字, type: string }
+          - { name: detail, label: 補充, type: string }
+      - name: sections
+        label: 段落
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{heading}"
+        fields:
+          - { name: heading, label: 小標, type: string }
+          - { name: paragraphs, label: 段落文字, type: text, list: true }
+          - name: figure
+            label: 圖片
+            type: object
+            fields:
+              - name: src
+                label: 圖片
+                type: image
+                options:
+                  path: assets/images/articles
+              - { name: alt, label: 圖片說明, type: string }
+              - { name: caption, label: 圖說, type: string }
+          - { name: after_paragraphs, label: 圖片後的段落, type: text, list: true }
+          - { name: numbered_list, label: 編號清單, type: text, list: true }
+          - name: tables
+            label: 表格
+            type: object
+            list: true
+            fields:
+              - { name: caption, label: 表格標題, type: string }
+              - { name: headers, label: 欄位名稱, type: string, list: true }
+              - name: rows
+                label: 資料列
+                type: object
+                list: true
+                fields:
+                  - { name: cells, label: 儲存格, type: string, list: true }
+          - { name: tail_paragraphs, label: 表格後的段落, type: text, list: true }
+          - name: related_link
+            label: 相關連結按鈕
+            type: object
+            fields:
+              - { name: label, label: 按鈕文字, type: string }
+              - { name: href, label: 連結, type: string }
+      - name: sources
+        label: 資料來源
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 來源文字, type: string }
+          - { name: url, label: 網址, type: string }
+      - name: checked_date
+        label: 資料查核日期
+        type: string
+
+  # ------------------------------------------------------------------ 首頁文案
+  - name: home
+    label: 首頁文案
+    icon: Home09
+    type: file
+    path: data/home.json
+    operations: false
+    fields:
+      - name: hero
+        label: 首屏
+        type: object
+        fields:
+          - { name: eyebrow, label: 小標, type: string, required: true }
+          - { name: title_line1, label: 大標第一行, type: string, required: true }
+          - { name: title_line2, label: 大標第二行, type: string, required: true }
+          - { name: subheadline, label: 副標, type: text, required: true }
+          - { name: cta_note, label: 按鈕下方小字, type: string, required: true }
+      - name: proof
+        label: 資歷小卡
+        type: object
+        list:
+          max: 4
+        fields:
+          - { name: label, label: 英文小字, type: string, required: true }
+          - { name: value, label: 內容, type: string, required: true }
+      - name: listings_section
+        label: 待售案件區塊
+        type: object
+        fields:
+          - { name: eyebrow, label: 小標, type: string, required: true }
+          - { name: heading, label: 標題, type: string, required: true }
+          - { name: description, label: 說明, type: text, required: true }
+      - name: articles_section
+        label: 文章區塊
+        type: object
+        fields:
+          - { name: eyebrow, label: 小標, type: string, required: true }
+          - { name: heading, label: 標題, type: string, required: true }

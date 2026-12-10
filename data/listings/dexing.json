@@ -1,0 +1,172 @@
+{
+  "slug": "dexing",
+  "status": "待售",
+  "order": 4,
+  "title": "德行東路 4 樓邊間 3 房",
+  "area": "士林",
+  "district_full": "士林區 德行東路 332 巷",
+  "price_wan": 2150,
+  "price_display": "2,150 萬",
+  "ping": 36.48,
+  "rooms": 3,
+  "layout": "3房2廳2衛",
+  "parking": false,
+  "building_class": "公寓",
+  "summary": "36.48 坪 · 3 房 2 廳 2 衛 · 邊間三面採光 · 公寓 4 樓",
+  "badges": [
+    "3 房 2 廳 2 衛",
+    "36.48 坪",
+    "邊間",
+    "三面採光",
+    "無車位"
+  ],
+  "statement": "邊間 · 三面採光 · 3 房 2 廳 2 衛 · 建坪 36.48 坪 · 座西朝東 · 無車位",
+  "specs": [
+    {
+      "label": "位置",
+      "value": "士林區德行東路 332 巷"
+    },
+    {
+      "label": "類型",
+      "value": "公寓"
+    },
+    {
+      "label": "樓層",
+      "value": "4 樓／5 樓，邊間，一層 2 戶"
+    },
+    {
+      "label": "格局",
+      "value": "3 房 2 廳 2 衛 2 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 44.4 年"
+    },
+    {
+      "label": "建坪",
+      "value": "36.48 坪"
+    },
+    {
+      "label": "主建物",
+      "value": "31.91 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 4.57 坪"
+    },
+    {
+      "label": "地坪",
+      "value": "10.72 坪"
+    },
+    {
+      "label": "車位",
+      "value": "無"
+    },
+    {
+      "label": "座向",
+      "value": "座西朝東"
+    },
+    {
+      "label": "管理費",
+      "value": "無"
+    },
+    {
+      "label": "增建",
+      "value": "陽台外移、陽台向外加蓋凸鐵窗，不在權狀坪數內"
+    },
+    {
+      "label": "生活",
+      "value": "芝山國小、雨聲國小、蘭雅國中、天母國中、天母運動公園、全聯、德東商圈"
+    }
+  ],
+  "hero": "/assets/images/listings/dexing/photo-01.jpg",
+  "hero_alt": "德行東路 4 樓邊間 3 房客廳與前陽台實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/dexing/photo-01.jpg",
+      "caption": "客廳與前陽台"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-02.jpg",
+      "caption": "客廳望向餐廳與房間"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-03.jpg",
+      "caption": "客廳整面收納櫃"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-04.jpg",
+      "caption": "客廳另一側"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-05.jpg",
+      "caption": "室內走道與房門"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-06.jpg",
+      "caption": "房門與衛浴入口"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-07.jpg",
+      "caption": "臥室與整面收納"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-08.jpg",
+      "caption": "臥室與窗戶"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-09.jpg",
+      "caption": "木地板房間"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-10.jpg",
+      "caption": "木地板房間另一側"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-11.jpg",
+      "caption": "衛浴與浴缸"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-12.jpg",
+      "caption": "另一間衛浴與淋浴區"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-13.jpg",
+      "caption": "陽台與入口"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-14.jpg",
+      "caption": "德行東路路口街景"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-15.jpg",
+      "caption": "德行東路公車站與路口"
+    },
+    {
+      "image": "/assets/images/listings/dexing/photo-16.jpg",
+      "caption": "芝山國小與周邊街道"
+    }
+  ],
+  "floorplan": "",
+  "video_url": "",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 12 月 4 日",
+    "scope": "士林區德行東路 113 年 11 月至 115 年 7 月 成交 11 筆",
+    "image": "/assets/images/listings/dexing/actual-price-01.png",
+    "image_alt": "士林區德行東路 實價登錄列表 11 筆"
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/dexing/og.jpg",
+  "home": {
+    "featured": false,
+    "order": 0,
+    "group": "tianmu",
+    "title": "",
+    "alt": "",
+    "district": "",
+    "summary": "",
+    "search": ""
+  }
+}

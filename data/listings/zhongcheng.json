@@ -1,0 +1,200 @@
+{
+  "slug": "zhongcheng",
+  "status": "待售",
+  "order": 14,
+  "title": "天母第一社區美裝四房",
+  "area": "士林",
+  "district_full": "士林區 忠誠路一段 16 巷",
+  "price_wan": 4980,
+  "price_display": "4,980 萬",
+  "ping": 49.46,
+  "rooms": 4,
+  "layout": "4房2廳2衛",
+  "parking": false,
+  "building_class": "社區大樓",
+  "summary": "49.46 坪 · 4 房 2 廳 2 衛 · 座北朝南 · 邊間三面採光",
+  "badges": [
+    "4 房 2 廳 2 衛",
+    "49.46 坪",
+    "邊間",
+    "三面採光",
+    "無車位"
+  ],
+  "statement": "圓盧 · 邊間三面採光 · 4 房 2 廳 2 衛 · 建坪 49.46 坪 · 座北朝南 · 無車位（可另租） · 捷運芝山站",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "圓盧"
+    },
+    {
+      "label": "位置",
+      "value": "士林區忠誠路一段 16 巷"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅"
+    },
+    {
+      "label": "樓層",
+      "value": "2 樓／6 樓，邊間，一層 2 戶"
+    },
+    {
+      "label": "格局",
+      "value": "4 房 2 廳 2 衛 1 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "40 年"
+    },
+    {
+      "label": "建坪",
+      "value": "49.46 坪"
+    },
+    {
+      "label": "主建物",
+      "value": "37.2 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 5.34 坪、雨遮 0.74 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "6.17 坪"
+    },
+    {
+      "label": "地坪",
+      "value": "10.85 坪"
+    },
+    {
+      "label": "車位",
+      "value": "無（可另租）"
+    },
+    {
+      "label": "座向",
+      "value": "座北朝南"
+    },
+    {
+      "label": "管理費",
+      "value": "2,600 元／月"
+    },
+    {
+      "label": "增建",
+      "value": "陽台外推、雨遮增建、外擴增建，不在權狀坪數內"
+    },
+    {
+      "label": "交通",
+      "value": "捷運芝山站"
+    },
+    {
+      "label": "生活",
+      "value": "忠誠公園、全聯、天母 SOGO 商圈、雨農國小、蘭雅國中"
+    }
+  ],
+  "hero": "/assets/images/listings/zhongcheng/photo-01.jpg",
+  "hero_alt": "天母第一社區美裝四房客廳望向陽台窗外一片綠實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-01.jpg",
+      "caption": "客廳望向陽台，窗外一片綠"
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-02.jpg",
+      "caption": "客廳電視牆，一路看到餐廳跟廚房"
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-03.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-04.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-05.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-06.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-07.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-08.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-09.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-10.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-11.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-12.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-13.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-14.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-15.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-16.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-17.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-18.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-19.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/zhongcheng/photo-20.jpg",
+      "caption": "工作陽台"
+    }
+  ],
+  "floorplan": "/assets/images/listings/zhongcheng/plan-01.jpg",
+  "video_url": "",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 11 月 22 日",
+    "scope": "同巷華廈／大樓最近 15 筆成交",
+    "image": "",
+    "image_alt": ""
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/zhongcheng/og.jpg",
+  "home": {
+    "featured": true,
+    "order": 2,
+    "group": "tianmu",
+    "title": "",
+    "alt": "天母第一社區美裝四房客廳望向窗外綠意實景",
+    "district": "士林區 忠誠路一段 16 巷",
+    "summary": "49.46 坪 · 4 房 2 廳 2 衛 · 座北朝南 · 邊間三面採光",
+    "search": "士林區 忠誠路一段16巷 天母第一社區 美裝四房 圓盧 49.46坪"
+  }
+}

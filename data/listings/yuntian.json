@@ -1,0 +1,172 @@
+{
+  "slug": "yuntian",
+  "status": "待售",
+  "order": 12,
+  "title": "雲天高樓溫泉美宅",
+  "area": "北投",
+  "district_full": "北投區 溫泉路",
+  "price_wan": 2588,
+  "price_display": "2,588 萬",
+  "ping": 38.46,
+  "rooms": 2,
+  "layout": "2房1廳1衛",
+  "parking": true,
+  "building_class": "社區大樓",
+  "summary": "38.46 坪 · 2 房 1 廳 1 衛 · 10 樓邊間三面採光 · 坡道平面車位",
+  "badges": [
+    "2 房 1 廳 1 衛",
+    "38.46 坪",
+    "邊間",
+    "三面採光",
+    "有車位"
+  ],
+  "statement": "雲天 · 邊間三面採光 · 2 房 1 廳 1 衛 · 建坪 38.46 坪（含車位） · 座東南朝西北 · 捷運北投站、新北投站",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "雲天"
+    },
+    {
+      "label": "位置",
+      "value": "北投區溫泉路"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅"
+    },
+    {
+      "label": "樓層",
+      "value": "10 樓／13 樓，邊間，一層 9 戶"
+    },
+    {
+      "label": "格局",
+      "value": "2 房 1 廳 1 衛 1 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 21.0 年"
+    },
+    {
+      "label": "建坪",
+      "value": "38.46 坪（含車位）"
+    },
+    {
+      "label": "主建物",
+      "value": "16.04 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 2.63 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "19.79 坪（含車位 9.01 坪）"
+    },
+    {
+      "label": "地坪",
+      "value": "6.40 坪"
+    },
+    {
+      "label": "車位",
+      "value": "B2 坡道平面（獎勵增設），含在總價，車位 300 萬"
+    },
+    {
+      "label": "座向",
+      "value": "座東南朝西北"
+    },
+    {
+      "label": "管理費",
+      "value": "3,243 元／月"
+    },
+    {
+      "label": "增建",
+      "value": "陽台外移、夾層加蓋，不在權狀坪數內"
+    },
+    {
+      "label": "交通",
+      "value": "捷運北投站、新北投站"
+    },
+    {
+      "label": "生活",
+      "value": "逸仙國小、北投國中、北投市場、七星公園"
+    }
+  ],
+  "hero": "/assets/images/listings/yuntian/photo-01.jpg",
+  "hero_alt": "雲天高樓溫泉美宅客廳實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/yuntian/photo-01.jpg",
+      "caption": "客廳"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-02.jpg",
+      "caption": "客廳與廚房區"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-03.jpg",
+      "caption": "入口樓梯與夾層"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-04.jpg",
+      "caption": "夾層空間"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-05.jpg",
+      "caption": "臥室"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-06.jpg",
+      "caption": "衛浴與梳妝台"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-07.jpg",
+      "caption": "室內湯屋"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-08.jpg",
+      "caption": "陽台望向山與街景"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-09.jpg",
+      "caption": "社區交誼空間"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-10.jpg",
+      "caption": "社區外觀"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-11.jpg",
+      "caption": "社區外觀與操場"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-12.jpg",
+      "caption": "高樓望向附近學校與山"
+    },
+    {
+      "image": "/assets/images/listings/yuntian/photo-13.jpg",
+      "caption": "高樓俯視操場"
+    }
+  ],
+  "floorplan": "/assets/images/listings/yuntian/plan-01.jpg",
+  "video_url": "",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 11 月 27 日",
+    "scope": "雲天成交 13 筆",
+    "image": "",
+    "image_alt": ""
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/yuntian/og.jpg",
+  "home": {
+    "featured": false,
+    "order": 0,
+    "group": "tianmu",
+    "title": "",
+    "alt": "",
+    "district": "",
+    "summary": "",
+    "search": ""
+  }
+}

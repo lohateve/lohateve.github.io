@@ -1,0 +1,208 @@
+{
+  "slug": "changyin",
+  "status": "待售",
+  "order": 2,
+  "title": "北士科常殷一域前棟兩房雙衛",
+  "area": "北投",
+  "district_full": "北投區 北科路",
+  "price_wan": 3790,
+  "price_display": "3,790 萬",
+  "ping": 39.51,
+  "rooms": 2,
+  "layout": "2房2廳1.5衛",
+  "parking": true,
+  "building_class": "社區大樓",
+  "summary": "39.51 坪 · 2 房 2 廳 1.5 衛 · 邊間兩面採光 · 坡道平面車位",
+  "badges": [
+    "2 房 2 廳 1.5 衛",
+    "39.51 坪",
+    "邊間",
+    "兩面採光",
+    "有車位"
+  ],
+  "statement": "常殷一域 · 邊間兩面採光 · 建坪 39.51 坪（含車位） · 座東北朝西南 · 捷運芝山站、明德站",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "常殷一域"
+    },
+    {
+      "label": "位置",
+      "value": "北投區北科路"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅"
+    },
+    {
+      "label": "樓層",
+      "value": "5 樓／9 樓，邊間，一層 5 戶"
+    },
+    {
+      "label": "格局",
+      "value": "2 房 2 廳 1.5 衛 1 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 1.1 年"
+    },
+    {
+      "label": "建坪",
+      "value": "39.51 坪（含車位）"
+    },
+    {
+      "label": "主建物",
+      "value": "15.41 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 1.50 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "22.60 坪（含車位 12.81 坪）"
+    },
+    {
+      "label": "地坪",
+      "value": "7.57 坪"
+    },
+    {
+      "label": "車位",
+      "value": "地下三層坡道平面，含在總價，車位 300 萬，車位管理費 800 元含在管理費"
+    },
+    {
+      "label": "座向",
+      "value": "座東北朝西南"
+    },
+    {
+      "label": "管理費",
+      "value": "5,606 元／月"
+    },
+    {
+      "label": "交通",
+      "value": "捷運芝山站、明德站"
+    },
+    {
+      "label": "生活",
+      "value": "北士科、文林國小、明德國中、石牌自強市場、軟橋公園"
+    }
+  ],
+  "hero": "/assets/images/listings/changyin/photo-01.jpg",
+  "hero_alt": "北士科常殷一域客廳餐廳與開放式廚房實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/changyin/photo-01.jpg",
+      "caption": "客廳餐廳與開放式廚房"
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-02.jpg",
+      "caption": "客廳餐廳另一側"
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-03.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-04.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-05.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-06.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-07.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-08.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-09.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-10.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-11.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-12.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-13.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-14.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-15.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-16.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-17.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-18.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-19.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-20.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-21.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-22.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/changyin/photo-23.jpg",
+      "caption": "附近街景與高樓"
+    }
+  ],
+  "floorplan": "/assets/images/listings/changyin/plan-01.jpg",
+  "video_url": "",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 11 月 27 日",
+    "scope": "同社區 常殷一域 41 筆",
+    "image": "",
+    "image_alt": ""
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/changyin/og.jpg",
+  "home": {
+    "featured": false,
+    "order": 0,
+    "group": "tianmu",
+    "title": "",
+    "alt": "",
+    "district": "",
+    "summary": "",
+    "search": ""
+  }
+}

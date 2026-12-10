@@ -1,0 +1,199 @@
+{
+  "slug": "daziran",
+  "status": "待售",
+  "order": 3,
+  "title": "獨家天母大自然景觀宅坡平車",
+  "area": "北投",
+  "district_full": "北投區 行義路",
+  "price_wan": 2350,
+  "price_display": "2,350 萬",
+  "ping": 41.23,
+  "rooms": 2,
+  "layout": "2房2廳2衛",
+  "parking": true,
+  "building_class": "社區大樓",
+  "summary": "41.23 坪 · 2 房 2 廳 2 衛 · 兩面採光 · 坡道平面車位",
+  "badges": [
+    "2 房 2 廳 2 衛",
+    "41.23 坪",
+    "兩面採光",
+    "有車位"
+  ],
+  "statement": "大自然社區 · 兩面採光 · 2 房 2 廳 2 衛 · 建坪 41.23 坪 · 座西朝東 · 捷運新北投站",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "大自然社區"
+    },
+    {
+      "label": "位置",
+      "value": "北投區行義路"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅"
+    },
+    {
+      "label": "樓層",
+      "value": "5 樓／7 樓，一層 2 戶"
+    },
+    {
+      "label": "格局",
+      "value": "2 房 2 廳 2 衛 1 室 2 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 41.9 年"
+    },
+    {
+      "label": "建坪",
+      "value": "41.23 坪"
+    },
+    {
+      "label": "主建物",
+      "value": "36.03 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 2.24 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "2.96 坪"
+    },
+    {
+      "label": "地坪",
+      "value": "9.10 坪"
+    },
+    {
+      "label": "車位",
+      "value": "B1 坡道平面，獨立權狀、僅有使用權，面積未提供，含在總價，車位 380 萬"
+    },
+    {
+      "label": "座向",
+      "value": "座西朝東"
+    },
+    {
+      "label": "管理費",
+      "value": "3,141 元／月"
+    },
+    {
+      "label": "交通",
+      "value": "捷運新北投站"
+    },
+    {
+      "label": "生活",
+      "value": "天溪綠地、天母國小、石牌國中、全聯北投行義店"
+    }
+  ],
+  "hero": "/assets/images/listings/daziran/photo-01.jpg",
+  "hero_alt": "大自然景觀宅客廳望向陽台與山景實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/daziran/photo-01.jpg",
+      "caption": "客廳望向陽台與山景"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-02.jpg",
+      "caption": "客廳沙發區與電視櫃"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-03.jpg",
+      "caption": "餐廳"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-04.jpg",
+      "caption": "餐廳望向客廳"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-05.jpg",
+      "caption": "衛浴"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-06.jpg",
+      "caption": "更衣室與洗衣機"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-07.jpg",
+      "caption": "臥室與書桌"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-08.jpg",
+      "caption": "臥室工作區"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-09.jpg",
+      "caption": "臥室另一側"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-10.jpg",
+      "caption": "臥室"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-11.jpg",
+      "caption": "臥室與衣櫃"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-12.jpg",
+      "caption": "衛浴"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-13.jpg",
+      "caption": "工作陽台與洗衣區"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-14.jpg",
+      "caption": "廚房"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-15.jpg",
+      "caption": "陽台外的山景"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-16.jpg",
+      "caption": "窗景山嵐"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-17.jpg",
+      "caption": "窗邊俯視社區步道與停車"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-18.jpg",
+      "caption": "窗景與山下道路"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-19.jpg",
+      "caption": "地下室走廊，聽濤樓乙"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-20.jpg",
+      "caption": "地下室坡道"
+    },
+    {
+      "image": "/assets/images/listings/daziran/photo-21.jpg",
+      "caption": "地下停車空間"
+    }
+  ],
+  "floorplan": "/assets/images/listings/daziran/plan-01.jpg",
+  "video_url": "https://www.instagram.com/reel/DfUaQK7s-XJ/",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 11 月 27 日",
+    "scope": "大自然華廈成交 8 筆",
+    "image": "/assets/images/listings/daziran/actual-price-01.jpg",
+    "image_alt": "大自然華廈 實價登錄列表 8 筆"
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/daziran/og.jpg",
+  "home": {
+    "featured": false,
+    "order": 0,
+    "group": "tianmu",
+    "title": "",
+    "alt": "",
+    "district": "",
+    "summary": "",
+    "search": ""
+  }
+}
