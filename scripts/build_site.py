@@ -244,6 +244,7 @@ def render_footer(prefix: str) -> str:
   </aside>
 
   <script src="{prefix}assets/js/site.js"></script>
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "189dc45e78c54d2ebfdc06c9483c843a"}}'></script>
 </body>
 </html>"""
 
@@ -953,7 +954,55 @@ def build_listing_detail(item: dict, all_listings: list[dict]) -> str:
 """
 
 
+
+_NW_UNITS: list[str] = []
+
+
+def set_nw_units(art: dict) -> None:
+    global _NW_UNITS
+    _NW_UNITS = sorted({u for u in (art.get("nowrap") or []) if u}, key=len, reverse=True)
+
+
+def esc_nw(text: str) -> str:
+    """Escape text and wrap listed phrases in <span class="nw">. Characters unchanged."""
+    out = esc(text)
+    if not _NW_UNITS:
+        return out
+    marks = []
+    for u in _NW_UNITS:
+        eu = esc(u)
+        start = 0
+        while True:
+            i = out.find(eu, start)
+            if i < 0:
+                break
+            marks.append((i, i + len(eu)))
+            start = i + len(eu)
+    marks.sort(key=lambda m: (m[0], -(m[1] - m[0])))
+    picked = []
+    for a, b in marks:
+        if any(a < pb and b > pa for pa, pb in picked):
+            continue
+        picked.append((a, b))
+    picked.sort()
+    res, pos = [], 0
+    for a, b in picked:
+        res.append(out[pos:a])
+        res.append(f'<span class="nw">{out[a:b]}</span>')
+        pos = b
+    res.append(out[pos:])
+    return "".join(res)
+
 def render_article_card(art: dict, link_prefix: str) -> str:
+    _saved_units = list(_NW_UNITS)
+    set_nw_units(art)
+    try:
+        return _render_article_card(art, link_prefix)
+    finally:
+        set_nw_units({"nowrap": _saved_units})
+
+
+def _render_article_card(art: dict, link_prefix: str) -> str:
     slug = art["slug"]
     search_blob = " ".join([art["title"], art["category_label"], art["summary"]])
     return f"""            <article class="article-card" data-category="{esc(art['category'])}" data-search="{esc(search_blob)}">
@@ -965,7 +1014,7 @@ def render_article_card(art: dict, link_prefix: str) -> str:
                   <span class="badge-tag caption-3">{esc(art['category_label'])}</span>
                   <span class="caption-4 gold-text mono-num">{esc(art['date_display'])}</span>
                 </div>
-                <h2 class="title-2"><a href="{link_prefix}{slug}/">{esc(art['title'])}</a></h2>
+                <h2 class="title-2"><a href="{link_prefix}{slug}/">{esc_nw(art['title'])}</a></h2>
                 <p class="body-6 muted-text">{esc(art['summary'])}</p>
                 <p class="caption-4 subtle-text">{esc(art['read_time'])}</p>
               </div>
@@ -984,6 +1033,18 @@ def build_articles_index(articles: list[dict]) -> str:
     nav = render_nav("articles", prefix)
     footer = render_footer(prefix)
     cards_html = "\n".join(render_article_card(art, "") for art in articles)
+    tabs = [("all", "全部筆記")]
+    for a in articles:
+        if (a["category"], a["category_label"]) not in tabs:
+            tabs.append((a["category"], a["category_label"]))
+    tab_lines = []
+    for key, label in tabs:
+        n = len(articles) if key == "all" else sum(1 for a in articles if a["category"] == key)
+        pressed = "true" if key == "all" else "false"
+        tab_lines.append(
+            f'            <button class="filter-tab button-sm" type="button" data-article-filter="{esc(key)}" aria-pressed="{pressed}">{esc(label)}（{n}）</button>'
+        )
+    filter_tabs = "\n".join(tab_lines)
 
     return f"""{head}
 <body>
@@ -1014,9 +1075,7 @@ def build_articles_index(articles: list[dict]) -> str:
       <div class="container portfolio-block">
         <div class="portfolio-toolbar" data-reveal>
           <div class="filter-tabs" role="group" aria-label="文章主題分類">
-            <button class="filter-tab button-sm" type="button" data-article-filter="all" aria-pressed="true">全部筆記（3）</button>
-            <button class="filter-tab button-sm" type="button" data-article-filter="tax" aria-pressed="false">稅務傳承（1）</button>
-            <button class="filter-tab button-sm" type="button" data-article-filter="market" aria-pressed="false">區域與移轉數據（2）</button>
+{filter_tabs}
           </div>
           <div class="search-box">
             {SEARCH_SVG}
@@ -1043,6 +1102,57 @@ def build_articles_index(articles: list[dict]) -> str:
 
 {footer}
 """
+
+
+def render_table(tbl: dict) -> str:
+    ths = "".join(f'<th class="caption-1">{esc(h)}</th>' for h in tbl["headers"])
+    trs = []
+    for row in tbl["rows"]:
+        tds = "".join(f'<td class="body-6">{esc_nw(cell)}</td>' for cell in row)
+        trs.append(f"                  <tr>{tds}</tr>")
+    rows_html = "\n".join(trs)
+    cap = ""
+    if tbl.get("caption"):
+        cap = f'\n              <caption class="caption-2 muted-text" style="text-align:left; padding: var(--space-75) var(--space-100);">{esc(tbl["caption"])}</caption>'
+    return f"""            <div class="data-table-wrap">
+              <table class="data-table">{cap}
+                <thead>
+                  <tr>{ths}</tr>
+                </thead>
+                <tbody>
+{rows_html}
+                </tbody>
+              </table>
+            </div>"""
+
+
+def render_figure(fig: dict, lazy: bool = True) -> str:
+    load = ' loading="lazy"' if lazy else ""
+    dims = ""
+    if fig.get("width") and fig.get("height"):
+        dims = f' width="{int(fig["width"])}" height="{int(fig["height"])}"'
+    cap = ""
+    if fig.get("caption"):
+        cap = f'\n              <figcaption class="article-figure-cap caption-2">{esc(fig["caption"])}</figcaption>'
+    return f"""            <figure class="article-figure">
+              <img class="article-figure-img" src="{esc(fig.get("local_src") or fig["src"])}" alt="{esc(fig['alt'])}"{dims}{load}>{cap}
+            </figure>"""
+
+
+def render_block(blk: dict) -> str:
+    if blk["type"] == "table":
+        return render_table(blk)
+    if blk["type"] == "figure":
+        return render_figure(blk, lazy=blk.get("lazy", True))
+    if blk["type"] == "p":
+        cls = blk.get("class", "body-3 muted-text")
+        if blk.get("href"):
+            return (
+                f'            <p class="{cls}"><a class="article-inline-link" href="{esc(blk["href"])}"'
+                f' target="_blank" rel="noopener noreferrer">{esc_nw(blk["text"])}</a></p>'
+            )
+        return f'            <p class="{cls}">{esc_nw(blk["text"])}</p>'
+    raise ValueError(f"unknown block type {blk['type']}")
 
 
 def build_article_detail(art: dict, all_articles: list[dict]) -> str:
@@ -1081,8 +1191,27 @@ def build_article_detail(art: dict, all_articles: list[dict]) -> str:
     )
     nav = render_nav("articles", prefix)
     footer = render_footer(prefix)
+    set_nw_units(art)
 
     callout_paras = "\n".join(f'            <p class="body-2">{esc(p)}</p>' for p in art["callout"])
+
+    if art.get("callout_label", "核心重點摘要"):
+        callout_open = (
+            '          <div class="article-callout">\n'
+            f'            <span class="caption-3 gold-text">{esc(art.get("callout_label", "核心重點摘要"))}</span>\n'
+        )
+    else:
+        callout_open = '          <div class="article-callout">\n'
+    if not art["callout"] and not art["kpis"]:
+        callout_open = None
+
+    lead_html = ""
+    if art.get("lead_figure"):
+        lead_html = (
+            '        <div class="article-lead-figure">\n'
+            + render_figure(art["lead_figure"], lazy=False).replace("            <", "          <")
+            + "\n        </div>\n"
+        )
 
     kpis_html = ""
     if art["kpis"]:
@@ -1102,7 +1231,14 @@ def build_article_detail(art: dict, all_articles: list[dict]) -> str:
     sec_blocks = []
     for sec in art["sections"]:
         parts = [f'          <section class="article-section-block">']
-        parts.append(f'            <h2 class="heading-4">{esc(sec["heading"])}</h2>')
+        if sec.get("heading"):
+            parts.append(f'            <h2 class="heading-4">{esc(sec["heading"])}</h2>')
+        if sec.get("blocks"):
+            for blk in sec["blocks"]:
+                parts.append(render_block(blk))
+            parts.append("          </section>")
+            sec_blocks.append("\n".join(parts))
+            continue
         for p in sec.get("paragraphs", []):
             parts.append(f'            <p class="body-3 muted-text">{esc(p)}</p>')
         if sec.get("numbered_list"):
@@ -1118,7 +1254,7 @@ def build_article_detail(art: dict, all_articles: list[dict]) -> str:
             fig = sec["figure"]
             parts.append(
                 f"""            <figure class="article-figure">
-              <img class="article-figure-img" src="{esc(fig['src'])}" alt="{esc(fig['alt'])}" loading="lazy">
+              <img class="article-figure-img" src="{esc(fig.get("local_src") or fig["src"])}" alt="{esc(fig['alt'])}" loading="lazy">
               <figcaption class="article-figure-cap caption-2">{esc(fig['caption'])}</figcaption>
             </figure>"""
             )
@@ -1128,7 +1264,7 @@ def build_article_detail(art: dict, all_articles: list[dict]) -> str:
             ths = "".join(f'<th class="caption-1">{esc(h)}</th>' for h in tbl["headers"])
             trs = []
             for row in tbl["rows"]:
-                tds = "".join(f'<td class="body-6">{esc(cell)}</td>' for cell in row)
+                tds = "".join(f'<td class="body-6">{esc_nw(cell)}</td>' for cell in row)
                 trs.append(f"                  <tr>{tds}</tr>")
             rows_html = "\n".join(trs)
             parts.append(
@@ -1159,18 +1295,38 @@ def build_article_detail(art: dict, all_articles: list[dict]) -> str:
     sources_html = "\n".join(
         f"""              <li class="source-item">
                 <a class="source-link body-6" href="{esc(s['url'])}" target="_blank" rel="noopener noreferrer">
-                  <span>{esc(s['title'])}</span>
+                  <span>{esc_nw(s['title'])}</span>
                   {ARROW_RIGHT_SVG}
                 </a>
               </li>"""
         for s in art["sources"]
     )
 
+    if callout_open is None:
+        callout_block = ""
+    else:
+        callout_block = callout_open + callout_paras + "\n" + kpis_html + "\n          </div>\n"
+
+    sources_heading = art.get("sources_heading", "官方與新聞查核資料來源")
+    checked_html = f'            <p class="caption-2 muted-text">{esc(art["checked_date"])}</p>'
+    sources_list = f"""            <ul class="source-list">
+{sources_html}
+            </ul>"""
+    if art.get("checked_after_sources"):
+        inner = f"{sources_list}\n{checked_html}"
+    else:
+        inner = f"{checked_html}\n{sources_list}"
+    sources_section = f"""          <section class="article-section-block">
+            <h2 class="heading-4">{esc(sources_heading)}</h2>
+{inner}
+          </section>"""
+
     other_articles = [a for a in all_articles if a["slug"] != slug]
     other_html = "\n".join(render_article_card(a, "../") for a in other_articles)
+    set_nw_units(art)
 
     return f"""{head}
-<body>
+<body class="article-detail">
 {nav}
 
   <main id="main-content">
@@ -1188,30 +1344,19 @@ def build_article_detail(art: dict, all_articles: list[dict]) -> str:
           <span class="caption-2 muted-text mono-num">{esc(art['date_display'])} · {esc(art['read_time'])}</span>
         </div>
         <h1 class="heading-2 hero-title">
-          <span class="hero-line">{esc(art['title'])}</span>
+          <span class="hero-line">{esc_nw(art['title'])}</span>
         </h1>
         <p class="caption-1 gold-text">作者：簡琛祐（STORY｜天母的優格）</p>
-      </div>
+{lead_html}      </div>
     </section>
 
     <section class="section-elevated">
       <div class="container">
         <article class="article-prose">
-          <div class="article-callout">
-            <span class="caption-3 gold-text">核心重點摘要</span>
-{callout_paras}
-{kpis_html}
-          </div>
-
+{callout_block}
 {sections_html}
 
-          <section class="article-section-block">
-            <h2 class="heading-4">官方與新聞查核資料來源</h2>
-            <p class="caption-2 muted-text">{esc(art['checked_date'])}</p>
-            <ul class="source-list">
-{sources_html}
-            </ul>
-          </section>
+{sources_section}
 
           <article class="guarantee-card" data-reveal>
             <span class="caption-3 gold-text">延伸服務</span>

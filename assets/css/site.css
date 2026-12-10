@@ -2471,3 +2471,54 @@ section[id] {
     padding: var(--space-400);
   }
 }
+
+/* New article: lead image directly under the title, inline links, blockquote-free follow */
+.article-lead-figure {
+  margin-top: var(--space-500);
+  width: 100%;
+  max-width: 960px;
+}
+
+.article-inline-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-gold);
+  text-underline-offset: 0.25em;
+}
+
+.article-inline-link:hover {
+  color: var(--accent-gold-hover);
+}
+
+/* Article detail: keep phrases together at spaces / punctuation, no mid-word CJK breaks */
+body.article-detail .hero-title {
+  max-width: 960px;
+  word-break: keep-all;
+  line-break: strict;
+}
+
+body.article-detail .article-prose p,
+body.article-detail .article-prose li,
+body.article-detail .article-prose h2,
+body.article-detail .data-table th,
+body.article-detail .data-table td,
+body.article-detail .source-link span {
+  word-break: keep-all;
+  line-break: strict;
+  overflow-wrap: anywhere;
+}
+
+body.article-detail .data-table td:first-child,
+body.article-detail .data-table th:first-child {
+  white-space: nowrap;
+}
+
+.nw {
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  body.article-detail h1.hero-title {
+    font-size: clamp(1.25rem, 6.4vw, 1.875rem);
+  }
+}
