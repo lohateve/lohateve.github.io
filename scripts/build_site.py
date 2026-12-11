@@ -441,7 +441,7 @@ def build_about() -> str:
         </nav>
         <p class="eyebrow caption-3">
           <span class="eyebrow-dot" aria-hidden="true"></span>
-          <span>ABOUT STORY CHIEN · 買賣租賃，我來搞定</span>
+          <span>ABOUT 天母的優格 · 買賣租賃，我來搞定</span>
         </p>
         <h1 class="heading-1 hero-title">
           <span class="hero-line">我是技術型房仲</span>
@@ -1456,7 +1456,7 @@ def build_article_detail(art: dict, all_articles: list[dict]) -> str:
         <h1 class="heading-2 hero-title">
           <span class="hero-line">{title_with_breaks(art)}</span>
         </h1>
-        <p class="caption-1 gold-text">作者：簡琛祐（STORY｜天母的優格）</p>
+        <p class="caption-1 gold-text">作者：簡琛祐（天母的優格）</p>
 {lead_html}      </div>
     </section>
 
