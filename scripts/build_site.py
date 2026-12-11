@@ -411,12 +411,12 @@ def build_about() -> str:
     footer = render_footer(prefix)
 
     skills = [
-        ("室內設計", "這是我的專長。看房子先看採光、格局與動線，還有怎麼改會更好住，協助屋主把空間潛力轉化為售價支撐。"),
-        ("裝修工程流程", "從開工到完工每一步怎麼走我都熟。買了舊屋想整修，或老屋委售面對屋況疑問，我都能陪您把順序排對。"),
-        ("空間現場攝影", "親自掌鏡把房子現場真實的尺度與光線拍出來，讓準買方在螢幕前就能先走進空間感受氛圍。"),
-        ("節奏剪輯影片", "把看屋影片剪成看得完的長度，格局關係和動線優點一支短片講清楚，有效過濾無效帶看。"),
+        ("室內設計", "這是我的專長。看房子先確認視線、格局與動線，怎麼改會更適合生活，協助屋主把空間潛力轉化為售價支撐。"),
+        ("裝修工程流程", "從開工到完工每一項細節都能信手捻來。買了舊屋想整修，或老屋委售面對屋況疑問，我都能協助您層層把關。"),
+        ("空間現場攝影", "仔細把房子現場真實的尺度與光線拍出來，讓準買方在螢幕前就能先走進空間感受氛圍。"),
+        ("節奏剪輯影片", "將屋內導覽紀錄剪輯為有質感的影片，格局關係和動線優點一支短片講清楚，過濾無效帶看。"),
         ("誠實白話文案", "不用空泛華麗的話術堆砌，用白話直接講清楚房屋的好處與需要注意的地方，加速雙方互信。"),
-        ("獨立網頁架設", "您現在瀏覽的整個網站架構，就是我自己寫碼設計與架設維護，讓每一間委託物件獲得專屬的獨立物件網頁。"),
+        ("獨立網頁架設", "靜態網站架設，詳細紀錄每個專案的細節與資訊，讓每一間委託物件獲得專屬的獨立物件網頁。"),
     ]
     skill_cards = "\n".join(
         f"""          <article class="benefit-card" data-reveal>
@@ -468,7 +468,7 @@ def build_about() -> str:
               <span class="caption-3 gold-text">我的背景 · REAL EXPERIENCE</span>
               <h2 class="heading-3">簡琛祐（天母的優格）</h2>
               <p class="body-3 muted-text">
-                2010 年開始從事房仲，以前是室內設計公司的合夥人，也曾任批踢踢（PTT）房地產買賣板板主。現在任職於圓璽不動產股份有限公司（中信房屋天母忠誠加盟店），專注服務天母與北投的買、賣、租賃委託。
+                2010 年開始從事房仲工作，室內設計公司的合夥經驗，曾任批踢踢（PTT）房屋買賣板板主。現在任職於圓璽不動產股份有限公司（中信房屋天母忠誠加盟店），專注服務天母與北投的買賣租賃委託。
               </p>
             </div>
 
@@ -487,13 +487,13 @@ def build_about() -> str:
               </div>
               <div class="skill-chip">
                 <span class="caption-3 gold-text mono-num">AREA</span>
-                <span class="title-3">深耕天母、北投與跨區高質宅</span>
+                <span class="title-3">經營天母、北投與跨區高質宅</span>
               </div>
             </div>
 
             <div class="result-actions">
               <a class="btn btn-primary button-md" href="{prefix}contact/#consult-form">
-                <span>預約一對一諮詢</span>
+                <span>預約專業諮詢</span>
                 {ARROW_RIGHT_SVG}
               </a>
               <a class="btn btn-secondary button-md" href="https://www.instagram.com/TMD_yogurt/" target="_blank" rel="noopener noreferrer">追蹤 Instagram</a>
@@ -512,7 +512,7 @@ def build_about() -> str:
           >
           <figcaption class="craft-banner-copy">
             <span class="caption-3 gold-text">服務範圍與後盾</span>
-            <h2 class="heading-4">從天母核心巷弄到雙北五大門市聯賣</h2>
+            <h2 class="heading-4">從天母核心巷弄到雙北五大服務店頭聯賣</h2>
             <p class="body-3 muted-text">
               核心服務區域為天母與北投，無論是想賣房、想買房或想租房，都能直接找我討論；所屬圓璽不動產同步串聯天母忠誠、天母蘭雅、仁愛敦南、信義 101 與林口 A9 據點，以及商仲、土開與資產管理部門。
             </p>
@@ -550,7 +550,7 @@ def build_about() -> str:
           <span class="caption-3 gold-text">想聊聊嗎</span>
           <h2 class="heading-3">想賣房、想買房、想租房，都可以直接私訊我</h2>
           <p class="body-3 muted-text">
-            不論是先盤點手邊天母房產的實價行情，還是正在尋找合適的天母或雙北好宅，歡迎隨時透過 LINE、電話、Instagram 私訊或預約單展開對話。
+            不論是貴府的實價行情，還是正在尋找合適的天母或雙北好宅，歡迎隨時透過 LINE、電話、Instagram 私訊或預約單展開對話。
           </p>
           <div class="result-actions">
             <a class="btn btn-primary button-md" href="{prefix}contact/#consult-form">
