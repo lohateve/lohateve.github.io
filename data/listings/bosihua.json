@@ -1,0 +1,216 @@
+{
+  "slug": "bosihua",
+  "status": "待售",
+  "order": 16,
+  "title": "宏普帛詩華｜景觀2房車位",
+  "area": "信義",
+  "district_full": "信義區 基隆路二段",
+  "price_wan": 3680,
+  "price_display": "3,680 萬",
+  "ping": 34.89,
+  "rooms": 2,
+  "layout": "2房2廳1衛",
+  "parking": true,
+  "building_class": "社區大樓",
+  "summary": "34.89 坪 · 2 房 2 廳 1 衛 · 邊間兩面採光 · B3 塔式車位",
+  "badges": [
+    "2 房 2 廳 1 衛",
+    "34.89 坪",
+    "邊間",
+    "兩面採光",
+    "有車位"
+  ],
+  "statement": "近捷運六張犁站 · 近101信義計畫區 · 近北醫大吳興街商圈 · 近臨江街夜市商圈 · 生活機能便利 · 知名建設公司品質可靠 · 邊間方正兩房屋況新穎",
+  "specs": [
+    {
+      "label": "社區",
+      "value": "帛詩華"
+    },
+    {
+      "label": "位置",
+      "value": "信義區基隆路二段"
+    },
+    {
+      "label": "類型",
+      "value": "電梯住宅"
+    },
+    {
+      "label": "樓層",
+      "value": "11 樓／15 樓，邊間，一層 5 戶"
+    },
+    {
+      "label": "格局",
+      "value": "2 房 2 廳 1 衛 2 陽台"
+    },
+    {
+      "label": "屋齡",
+      "value": "約 12.1 年"
+    },
+    {
+      "label": "建坪",
+      "value": "34.89 坪（含車位）"
+    },
+    {
+      "label": "主建物",
+      "value": "17.74 坪"
+    },
+    {
+      "label": "附屬建物",
+      "value": "陽台 3.17 坪、雨遮 0.09 坪"
+    },
+    {
+      "label": "共有部分",
+      "value": "13.90 坪（含車位 4.20 坪）"
+    },
+    {
+      "label": "地坪",
+      "value": "2.45 坪"
+    },
+    {
+      "label": "車位",
+      "value": "B3 塔式，含在總價，車位 230 萬，車長 5.2 公尺、車寬 2.1 公尺、車高 1.85 公尺"
+    },
+    {
+      "label": "座向",
+      "value": "座東南朝西北"
+    },
+    {
+      "label": "管理費",
+      "value": "7,131 元／月，含車位管理費"
+    },
+    {
+      "label": "交通",
+      "value": "捷運文湖線六張犁站"
+    },
+    {
+      "label": "生活",
+      "value": "臨江市場、景勤二號公園、三興國小、芳和實中／信義國中"
+    }
+  ],
+  "hero": "/assets/images/listings/bosihua/photo-01.jpg",
+  "hero_alt": "宏普帛詩華景觀2房車位陽台望向信義區城市天際線實景",
+  "photos": [
+    {
+      "image": "/assets/images/listings/bosihua/photo-01.jpg",
+      "caption": "陽台望向信義區城市景觀"
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-02.jpg",
+      "caption": "客廳"
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-03.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-04.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-05.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-06.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-07.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-08.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-09.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-10.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-11.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-12.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-13.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-14.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-15.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-16.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-17.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-18.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-19.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-20.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-21.jpg",
+      "caption": "車位規格牌"
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-22.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-23.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-24.jpg",
+      "caption": ""
+    },
+    {
+      "image": "/assets/images/listings/bosihua/photo-25.jpg",
+      "caption": ""
+    }
+  ],
+  "floorplan": "/assets/images/listings/bosihua/plan-01.jpg",
+  "video_url": "",
+  "registry": {
+    "source": "內政部不動產交易實價查詢服務網",
+    "date": "2026 年 12 月 12 日",
+    "scope": "帛詩華 113 年 11 月至 115 年 11 月 成交 7 筆",
+    "image": "/assets/images/listings/bosihua/actual-price-01.jpg",
+    "image_alt": "帛詩華 實價登錄列表 共 7 筆"
+  },
+  "highlights": [],
+  "ai_note": "",
+  "og_image": "/assets/images/listings/bosihua/og.jpg",
+  "home": {
+    "featured": true,
+    "order": 6,
+    "group": "xinyi",
+    "title": "宏普帛詩華景觀2房車位",
+    "alt": "宏普帛詩華景觀2房車位陽台望向信義區城市天際線實景",
+    "district": "信義區 基隆路二段",
+    "summary": "34.89 坪 · 2 房 2 廳 1 衛 · 邊間兩面採光 · B3 塔式車位",
+    "search": "信義區 基隆路二段 宏普帛詩華 景觀2房車位 34.89坪 六張犁站"
+  }
+}

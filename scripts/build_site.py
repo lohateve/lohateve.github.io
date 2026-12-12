@@ -274,7 +274,7 @@ def home_article_card(art: dict) -> str:
         set_nw_units({"nowrap": saved})
 
 
-HOME_GROUP_LABELS = {"tianmu": "天母精選", "flagship": "跨區豪宅"}
+HOME_GROUP_LABELS = {"tianmu": "天母精選", "flagship": "跨區豪宅", "xinyi": "信義精選"}
 
 
 def home_listing_card(item: dict) -> str:

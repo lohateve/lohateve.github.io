@@ -257,6 +257,7 @@ content:
               values:
                 - { value: tianmu, label: 天母精選 }
                 - { value: flagship, label: 跨區豪宅 }
+                - { value: xinyi, label: 信義精選 }
           - name: title
             label: 首頁顯示案名
             type: string
